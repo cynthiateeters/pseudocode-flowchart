@@ -1,0 +1,21 @@
+// ================================================
+// Topic: Simple counting loop
+// File: loop-simple.pseudo
+// ================================================
+// Learning objectives:
+// - FOR loop syntax
+// - Loop counter variable
+// - Counting from start to end
+// ================================================
+
+// The simplest loop - count from 1 to 5
+
+BEGIN
+    DISPLAY "Let's count to 5!"
+
+    FOR i = 1 TO 5 STEP 1
+        DISPLAY i
+    NEXT i
+
+    DISPLAY "Done counting!"
+END

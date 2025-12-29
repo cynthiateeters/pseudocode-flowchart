@@ -1,0 +1,74 @@
+// ================================================
+// Topic: Input validation patterns
+// File: validation.pseudo
+// ================================================
+// Learning objectives:
+// - Validate user input before using it
+// - Loop until valid input received
+// - Provide helpful error messages
+// ================================================
+
+// Always validate input from users!
+
+BEGIN
+    // ==========================================
+    // Pattern 1: Range validation
+    // Ensure number is within acceptable range
+    // ==========================================
+    DISPLAY "--- Age Validation ---"
+    SET validAge = false
+
+    WHILE validAge = false
+        DISPLAY "Enter your age (0-120):"
+        INPUT age
+
+        IF age >= 0 AND age <= 120 THEN
+            SET validAge = true
+            DISPLAY "Age accepted: " + age
+        ELSE
+            DISPLAY "Invalid age. Please try again."
+        ENDIF
+    ENDWHILE
+
+    // ==========================================
+    // Pattern 2: Menu choice validation
+    // Ensure selection is a valid option
+    // ==========================================
+    DISPLAY "--- Menu Validation ---"
+    SET validChoice = false
+
+    WHILE validChoice = false
+        DISPLAY "Select an option:"
+        DISPLAY "1. Start"
+        DISPLAY "2. Settings"
+        DISPLAY "3. Quit"
+        INPUT choice
+
+        IF choice >= 1 AND choice <= 3 THEN
+            SET validChoice = true
+            DISPLAY "You selected option " + choice
+        ELSE
+            DISPLAY "Invalid choice. Enter 1, 2, or 3."
+        ENDIF
+    ENDWHILE
+
+    // ==========================================
+    // Pattern 3: Yes/No validation
+    // Accept only Y or N responses
+    // ==========================================
+    DISPLAY "--- Yes/No Validation ---"
+    SET validResponse = false
+
+    WHILE validResponse = false
+        DISPLAY "Continue? (Y/N):"
+        INPUT response
+
+        IF response = "Y" OR response = "N" THEN
+            SET validResponse = true
+        ELSE
+            DISPLAY "Please enter Y or N only."
+        ENDIF
+    ENDWHILE
+
+    DISPLAY "Validation complete!"
+END

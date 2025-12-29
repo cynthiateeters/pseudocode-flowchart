@@ -1,0 +1,40 @@
+// ================================================
+// Topic: Tip calculator
+// File: tip-calculator.pseudo
+// ================================================
+// Learning objectives:
+// - Complete working program
+// - Percentage calculations
+// - User input and output
+// ================================================
+
+// Calculate tip and total for a restaurant bill
+
+BEGIN
+    DISPLAY "=== Tip Calculator ==="
+    DISPLAY ""
+
+    // Get the bill amount
+    DISPLAY "Enter bill amount: $"
+    INPUT billAmount
+
+    // Get tip percentage
+    DISPLAY "Enter tip percentage (15, 18, or 20):"
+    INPUT tipPercent
+
+    // Calculate tip amount
+    SET tipAmount = billAmount * tipPercent
+    SET tipAmount = tipAmount / 100
+
+    // Calculate total
+    SET totalAmount = billAmount + tipAmount
+
+    // Display results
+    DISPLAY ""
+    DISPLAY "--- Your Receipt ---"
+    DISPLAY "Bill:  $" + billAmount
+    DISPLAY "Tip:   $" + tipAmount
+    DISPLAY "Total: $" + totalAmount
+    DISPLAY ""
+    DISPLAY "Thank you!"
+END

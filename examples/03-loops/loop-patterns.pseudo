@@ -1,0 +1,61 @@
+// ================================================
+// Topic: Common loop patterns
+// File: loop-patterns.pseudo
+// ================================================
+// Learning objectives:
+// - Counter pattern (counting occurrences)
+// - Accumulator pattern (summing values)
+// - Sentinel pattern (loop until special value)
+// ================================================
+
+// Three essential loop patterns every programmer should know
+
+BEGIN
+    // ==========================================
+    // Pattern 1: COUNTER
+    // Count how many times something happens
+    // ==========================================
+    DISPLAY "--- Counter Pattern ---"
+    SET count = 0
+    SET numbers[0] = 5
+    SET numbers[1] = -2
+    SET numbers[2] = 8
+    SET numbers[3] = -1
+    SET numbers[4] = 3
+
+    FOR i = 0 TO 4 STEP 1
+        IF numbers[i] > 0 THEN
+            SET count = count + 1
+        ENDIF
+    NEXT i
+    DISPLAY "Positive numbers found: " + count
+
+    // ==========================================
+    // Pattern 2: ACCUMULATOR
+    // Add up values to get a total
+    // ==========================================
+    DISPLAY "--- Accumulator Pattern ---"
+    SET total = 0
+
+    FOR i = 0 TO 4 STEP 1
+        SET total = total + numbers[i]
+    NEXT i
+    DISPLAY "Sum of all numbers: " + total
+
+    // ==========================================
+    // Pattern 3: SENTINEL
+    // Loop until user enters special value
+    // ==========================================
+    DISPLAY "--- Sentinel Pattern ---"
+    DISPLAY "Enter numbers to add. Enter -999 to stop."
+    SET sum = 0
+    SET value = 0
+
+    WHILE value <> -999
+        INPUT value
+        IF value <> -999 THEN
+            SET sum = sum + value
+        ENDIF
+    ENDWHILE
+    DISPLAY "Total entered: " + sum
+END

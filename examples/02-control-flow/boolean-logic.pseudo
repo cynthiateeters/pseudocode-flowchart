@@ -1,0 +1,44 @@
+// ================================================
+// Topic: Boolean logic operators
+// File: boolean-logic.pseudo
+// ================================================
+// Learning objectives:
+// - AND operator (both must be true)
+// - OR operator (at least one must be true)
+// - NOT operator (reverses true/false)
+// ================================================
+
+// Boolean logic examples in isolation
+
+BEGIN
+    SET age = 25
+    SET hasLicense = true
+    SET hasInsurance = true
+
+    // AND: Both conditions must be true
+    DISPLAY "--- AND Examples ---"
+    IF age >= 18 AND hasLicense = true THEN
+        DISPLAY "Can drive: age OK AND has license"
+    ENDIF
+
+    // OR: At least one condition must be true
+    DISPLAY "--- OR Examples ---"
+    SET isWeekend = false
+    SET isHoliday = true
+    IF isWeekend = true OR isHoliday = true THEN
+        DISPLAY "Day off: weekend OR holiday"
+    ENDIF
+
+    // NOT: Reverses the condition
+    DISPLAY "--- NOT Examples ---"
+    SET isRaining = false
+    IF NOT isRaining THEN
+        DISPLAY "Not raining: go outside!"
+    ENDIF
+
+    // Combined: Multiple operators together
+    DISPLAY "--- Combined Example ---"
+    IF age >= 18 AND hasLicense = true AND hasInsurance = true THEN
+        DISPLAY "Fully qualified to drive!"
+    ENDIF
+END

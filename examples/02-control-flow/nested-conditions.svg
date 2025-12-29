@@ -1,0 +1,696 @@
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+                <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" 
+                width="620" height="1767" shape-rendering="optimizeSpeed">
+                
+            <g>
+                <rect x="50" y="80"
+            width="81.2" height="30"
+            style="fill:#a5d6a7; stroke:#444; stroke-width:1" />
+                    
+                <line x1="60" y1="80" x2="60" y2="110"
+                style="fill:#a5d6a7; stroke:#444; stroke-width:1" />
+                <line x1="121.19999999999999" y1="80" x2="121.19999999999999" y2="110"
+                style="fill:#a5d6a7; stroke:#444; stroke-width:1" />
+             
+                <title>Main</title>
+            <text x="75" y="100"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="75" y="100">Main</tspan>
+            </text>
+                
+            </g>
+                <g>
+                   <rect x="87" y="128.5"
+            width="217.2" height="30"
+            rx="3" ry="3"
+            style="fill:#90caf9; stroke:#444; stroke-width:1" />
+                   <title>output &quot;Enter your age:&quot;</title>
+            <text x="102" y="148.5"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="102" y="148.5">output &quot;Enter your age:&quot;</tspan>
+            </text>
+                   
+                   
+                </g>
+                <g>
+                   <rect x="87" y="177"
+            width="100.2" height="30"
+            rx="3" ry="3"
+            style="fill:#90caf9; stroke:#444; stroke-width:1" />
+                   <title>input age</title>
+            <text x="102" y="197"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="102" y="197">input age</tspan>
+            </text>
+                   
+                   
+                </g>
+                <g>
+                   <rect x="87" y="225.5"
+            width="342" height="30"
+            rx="3" ry="3"
+            style="fill:#90caf9; stroke:#444; stroke-width:1" />
+                   <title>output &quot;Do you have a ticket? (yes/no):&quot;</title>
+            <text x="102" y="245.5"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="102" y="245.5">output &quot;Do you have a ticket? (yes/no):&quot;</tspan>
+            </text>
+                   
+                   
+                </g>
+                <g>
+                   <rect x="87" y="274"
+            width="209.4" height="30"
+            rx="3" ry="3"
+            style="fill:#90caf9; stroke:#444; stroke-width:1" />
+                   <title>input hasTicketResponse</title>
+            <text x="102" y="294"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="102" y="294">input hasTicketResponse</tspan>
+            </text>
+                   
+                   
+                </g>
+                <g>
+                   <rect x="87" y="322.5"
+            width="334.2" height="30"
+            rx="3" ry="3"
+            style="fill:#90caf9; stroke:#444; stroke-width:1" />
+                   <title>hasTicket ← (hasTicketResponse = &quot;yes&quot;)</title>
+            <text x="102" y="342.5"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="102" y="342.5">hasTicket ← (hasTicketResponse = &quot;yes&quot;)</tspan>
+            </text>
+                   
+                   
+                </g><g>
+            <rect x="117" y="386"
+            width="130.2" height="30"
+            rx="3" ry="3"
+            style="fill:#ce93d8; stroke:#444; stroke-width:1" />                
+            <polygon points="87,401 117,371 147,401 117,431"
+            style="fill:#ce93d8; stroke:#444; stroke-width:1" />
+            <title>age &gt;= 18</title>
+            <text x="162" y="406"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="162" y="406">age &gt;= 18</tspan>
+            </text>
+            
+            <text x="109.2" y="406"
+        font-family="monospace" font-size="13" fill="#222">if</text> <text x="124.8" y="432.95"
+        font-family="monospace" font-size="13" fill="#222">+</text> 
+        </g><g>
+            <rect x="167" y="456"
+            width="184.8" height="30"
+            rx="3" ry="3"
+            style="fill:#ce93d8; stroke:#444; stroke-width:1" />                
+            <polygon points="137,471 167,441 197,471 167,501"
+            style="fill:#ce93d8; stroke:#444; stroke-width:1" />
+            <title>hasTicket = true</title>
+            <text x="212" y="476"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="212" y="476">hasTicket = true</tspan>
+            </text>
+            
+            <text x="159.2" y="476"
+        font-family="monospace" font-size="13" fill="#222">if</text> <text x="174.8" y="502.95"
+        font-family="monospace" font-size="13" fill="#222">+</text> 
+        </g>
+                <g>
+                   <rect x="187" y="511"
+            width="264" height="30"
+            rx="3" ry="3"
+            style="fill:#90caf9; stroke:#444; stroke-width:1" />
+                   <title>output &quot;Welcome to the event!&quot;</title>
+            <text x="202" y="531"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="202" y="531">output &quot;Welcome to the event!&quot;</tspan>
+            </text>
+                   
+                   
+                </g>
+                <g>
+                   <rect x="187" y="559.5"
+            width="209.4" height="30"
+            rx="3" ry="3"
+            style="fill:#90caf9; stroke:#444; stroke-width:1" />
+                   <title>output &quot;Enjoy the show&quot;</title>
+            <text x="202" y="579.5"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="202" y="579.5">output &quot;Enjoy the show&quot;</tspan>
+            </text>
+                   
+                   
+                </g>
+                <g>
+                   <rect x="87" y="609.5"
+            width="217.2" height="30"
+            rx="3" ry="3"
+            style="fill:#90caf9; stroke:#444; stroke-width:1" />
+                   <title>output &quot;Enter username:&quot;</title>
+            <text x="102" y="629.5"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="102" y="629.5">output &quot;Enter username:&quot;</tspan>
+            </text>
+                   
+                   
+                </g>
+                <g>
+                   <rect x="87" y="658"
+            width="139.2" height="30"
+            rx="3" ry="3"
+            style="fill:#90caf9; stroke:#444; stroke-width:1" />
+                   <title>input username</title>
+            <text x="102" y="678"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="102" y="678">input username</tspan>
+            </text>
+                   
+                   
+                </g>
+                <g>
+                   <rect x="87" y="706.5"
+            width="217.2" height="30"
+            rx="3" ry="3"
+            style="fill:#90caf9; stroke:#444; stroke-width:1" />
+                   <title>output &quot;Enter password:&quot;</title>
+            <text x="102" y="726.5"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="102" y="726.5">output &quot;Enter password:&quot;</tspan>
+            </text>
+                   
+                   
+                </g>
+                <g>
+                   <rect x="87" y="755"
+            width="139.2" height="30"
+            rx="3" ry="3"
+            style="fill:#90caf9; stroke:#444; stroke-width:1" />
+                   <title>input password</title>
+            <text x="102" y="775"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="102" y="775">input password</tspan>
+            </text>
+                   
+                   
+                </g><g>
+            <rect x="117" y="818.5"
+            width="200.4" height="30"
+            rx="3" ry="3"
+            style="fill:#ce93d8; stroke:#444; stroke-width:1" />                
+            <polygon points="87,833.5 117,803.5 147,833.5 117,863.5"
+            style="fill:#ce93d8; stroke:#444; stroke-width:1" />
+            <title>username = &quot;admin&quot;</title>
+            <text x="162" y="838.5"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="162" y="838.5">username = &quot;admin&quot;</tspan>
+            </text>
+            
+            <text x="109.2" y="838.5"
+        font-family="monospace" font-size="13" fill="#222">if</text> <text x="124.8" y="865.45"
+        font-family="monospace" font-size="13" fill="#222">+</text> 
+        </g><g>
+            <rect x="167" y="888.5"
+            width="231.60000000000002" height="30"
+            rx="3" ry="3"
+            style="fill:#ce93d8; stroke:#444; stroke-width:1" />                
+            <polygon points="137,903.5 167,873.5 197,903.5 167,933.5"
+            style="fill:#ce93d8; stroke:#444; stroke-width:1" />
+            <title>password = &quot;secret123&quot;</title>
+            <text x="212" y="908.5"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="212" y="908.5">password = &quot;secret123&quot;</tspan>
+            </text>
+            
+            <text x="159.2" y="908.5"
+        font-family="monospace" font-size="13" fill="#222">if</text> <text x="174.8" y="935.45"
+        font-family="monospace" font-size="13" fill="#222">+</text> 
+        </g>
+                <g>
+                   <rect x="187" y="943.5"
+            width="232.79999999999998" height="30"
+            rx="3" ry="3"
+            style="fill:#90caf9; stroke:#444; stroke-width:1" />
+                   <title>output &quot;Login successful!&quot;</title>
+            <text x="202" y="963.5"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="202" y="963.5">output &quot;Login successful!&quot;</tspan>
+            </text>
+                   
+                   
+                </g>
+                <g>
+                   <rect x="187" y="992"
+            width="271.79999999999995" height="30"
+            rx="3" ry="3"
+            style="fill:#90caf9; stroke:#444; stroke-width:1" />
+                   <title>output &quot;Welcome, Administrator&quot;</title>
+            <text x="202" y="1012"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="202" y="1012">output &quot;Welcome, Administrator&quot;</tspan>
+            </text>
+                   
+                   
+                </g>
+                <g>
+                   <rect x="187" y="1040.5"
+            width="357.59999999999997" height="30"
+            rx="3" ry="3"
+            style="fill:#90caf9; stroke:#444; stroke-width:1" />
+                   <title>output &quot;Enable two-factor auth? (yes/no):&quot;</title>
+            <text x="202" y="1060.5"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="202" y="1060.5">output &quot;Enable two-factor auth? (yes/no):&quot;</tspan>
+            </text>
+                   
+                   
+                </g>
+                <g>
+                   <rect x="187" y="1089"
+            width="147" height="30"
+            rx="3" ry="3"
+            style="fill:#90caf9; stroke:#444; stroke-width:1" />
+                   <title>input twoFactor</title>
+            <text x="202" y="1109"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="202" y="1109">input twoFactor</tspan>
+            </text>
+                   
+                   
+                </g><g>
+            <rect x="217" y="1152.5"
+            width="192.6" height="30"
+            rx="3" ry="3"
+            style="fill:#ce93d8; stroke:#444; stroke-width:1" />                
+            <polygon points="187,1167.5 217,1137.5 247,1167.5 217,1197.5"
+            style="fill:#ce93d8; stroke:#444; stroke-width:1" />
+            <title>twoFactor = &quot;yes&quot;</title>
+            <text x="262" y="1172.5"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="262" y="1172.5">twoFactor = &quot;yes&quot;</tspan>
+            </text>
+            
+            <text x="209.2" y="1172.5"
+        font-family="monospace" font-size="13" fill="#222">if</text> <text x="224.8" y="1199.45"
+        font-family="monospace" font-size="13" fill="#222">+</text> 
+        </g>
+                <g>
+                   <rect x="237" y="1207.5"
+            width="357.59999999999997" height="30"
+            rx="3" ry="3"
+            style="fill:#90caf9; stroke:#444; stroke-width:1" />
+                   <title>output &quot;Two-factor authentication enabled&quot;</title>
+            <text x="252" y="1227.5"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="252" y="1227.5">output &quot;Two-factor authentication enabled&quot;</tspan>
+            </text>
+                   
+                   
+                </g>
+                <g>
+                   <rect x="87" y="1257.5"
+            width="217.2" height="30"
+            rx="3" ry="3"
+            style="fill:#90caf9; stroke:#444; stroke-width:1" />
+                   <title>category ← &quot;electronics&quot;</title>
+            <text x="102" y="1277.5"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="102" y="1277.5">category ← &quot;electronics&quot;</tspan>
+            </text>
+                   
+                   
+                </g>
+                <g>
+                   <rect x="87" y="1306"
+            width="115.8" height="30"
+            rx="3" ry="3"
+            style="fill:#90caf9; stroke:#444; stroke-width:1" />
+                   <title>price ← 500</title>
+            <text x="102" y="1326"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="102" y="1326">price ← 500</tspan>
+            </text>
+                   
+                   
+                </g>
+                <g>
+                   <rect x="87" y="1354.5"
+            width="193.79999999999998" height="30"
+            rx="3" ry="3"
+            style="fill:#90caf9; stroke:#444; stroke-width:1" />
+                   <title>memberStatus ← &quot;gold&quot;</title>
+            <text x="102" y="1374.5"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="102" y="1374.5">memberStatus ← &quot;gold&quot;</tspan>
+            </text>
+                   
+                   
+                </g><g>
+            <rect x="117" y="1418"
+            width="247.2" height="30"
+            rx="3" ry="3"
+            style="fill:#ce93d8; stroke:#444; stroke-width:1" />                
+            <polygon points="87,1433 117,1403 147,1433 117,1463"
+            style="fill:#ce93d8; stroke:#444; stroke-width:1" />
+            <title>category = &quot;electronics&quot;</title>
+            <text x="162" y="1438"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="162" y="1438">category = &quot;electronics&quot;</tspan>
+            </text>
+            
+            <text x="109.2" y="1438"
+        font-family="monospace" font-size="13" fill="#222">if</text> <text x="124.8" y="1464.95"
+        font-family="monospace" font-size="13" fill="#222">+</text> 
+        </g><g>
+            <rect x="167" y="1488"
+            width="145.8" height="30"
+            rx="3" ry="3"
+            style="fill:#ce93d8; stroke:#444; stroke-width:1" />                
+            <polygon points="137,1503 167,1473 197,1503 167,1533"
+            style="fill:#ce93d8; stroke:#444; stroke-width:1" />
+            <title>price &gt; 100</title>
+            <text x="212" y="1508"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="212" y="1508">price &gt; 100</tspan>
+            </text>
+            
+            <text x="159.2" y="1508"
+        font-family="monospace" font-size="13" fill="#222">if</text> <text x="174.8" y="1534.95"
+        font-family="monospace" font-size="13" fill="#222">+</text> 
+        </g><g>
+            <rect x="217" y="1558"
+            width="223.79999999999998" height="30"
+            rx="3" ry="3"
+            style="fill:#ce93d8; stroke:#444; stroke-width:1" />                
+            <polygon points="187,1573 217,1543 247,1573 217,1603"
+            style="fill:#ce93d8; stroke:#444; stroke-width:1" />
+            <title>memberStatus = &quot;gold&quot;</title>
+            <text x="262" y="1578"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="262" y="1578">memberStatus = &quot;gold&quot;</tspan>
+            </text>
+            
+            <text x="209.2" y="1578"
+        font-family="monospace" font-size="13" fill="#222">if</text> <text x="224.8" y="1604.95"
+        font-family="monospace" font-size="13" fill="#222">+</text> 
+        </g>
+                <g>
+                   <rect x="237" y="1613"
+            width="264" height="30"
+            rx="3" ry="3"
+            style="fill:#90caf9; stroke:#444; stroke-width:1" />
+                   <title>output &quot;20% discount applied!&quot;</title>
+            <text x="252" y="1633"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="252" y="1633">output &quot;20% discount applied!&quot;</tspan>
+            </text>
+                   
+                   
+                </g>
+                <g>
+                   <rect x="237" y="1661.5"
+            width="225" height="30"
+            rx="3" ry="3"
+            style="fill:#90caf9; stroke:#444; stroke-width:1" />
+                   <title>finalPrice ← price * 0.80</title>
+            <text x="252" y="1681.5"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="252" y="1681.5">finalPrice ← price * 0.80</tspan>
+            </text>
+                   
+                   
+                </g>
+                <g>
+                   <rect x="187" y="1711.5"
+            width="310.8" height="30"
+            rx="3" ry="3"
+            style="fill:#90caf9; stroke:#444; stroke-width:1" />
+                   <title>output &quot;Final price: $&quot; + finalPrice</title>
+            <text x="202" y="1731.5"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="202" y="1731.5">output &quot;Final price: $&quot; + finalPrice</tspan>
+            </text>
+                   
+                   
+                </g>
+            <g>
+               <rect x="25" y="13.75"
+            width="84" height="24"
+            style="fill:#fff59d; stroke:#444; stroke-width:1" />
+               <circle cx="25" cy="25" r="15"
+        style="fill:#fff59d; stroke:#444; stroke-width:1" />
+               <title>start</title>
+            <text x="55" y="30"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="55" y="30">start</tspan>
+            </text>
+            </g>
+            <g>
+               <path d="M25, 40 L25 91 Q25 95
+                29 95
+                L42 95 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M42, 92 L50, 95 L42, 98 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M68.5, 110 L68.5 139.5 Q68.5 143.5
+                72.5 143.5
+                L79 143.5 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M79, 140.5 L87, 143.5 L79, 146.5 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M68.5, 110 L68.5 188 Q68.5 192
+                72.5 192
+                L79 192 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M79, 189 L87, 192 L79, 195 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M68.5, 110 L68.5 236.5 Q68.5 240.5
+                72.5 240.5
+                L79 240.5 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M79, 237.5 L87, 240.5 L79, 243.5 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M68.5, 110 L68.5 285 Q68.5 289
+                72.5 289
+                L79 289 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M79, 286 L87, 289 L79, 292 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M68.5, 110 L68.5 333.5 Q68.5 337.5
+                72.5 337.5
+                L79 337.5 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M79, 334.5 L87, 337.5 L79, 340.5 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M68.5, 110 L68.5 397 Q68.5 401
+                72.5 401
+                L79 401 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M79, 398 L87, 401 L79, 404 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M117, 431 L117 467 Q117 471
+                121 471
+                L129 471 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M129, 468 L137, 471 L129, 474 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M167, 501 L167 522 Q167 526
+                171 526
+                L179 526 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M179, 523 L187, 526 L179, 529 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M167, 501 L167 570.5 Q167 574.5
+                171 574.5
+                L179 574.5 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M179, 571.5 L187, 574.5 L179, 577.5 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M68.5, 110 L68.5 620.5 Q68.5 624.5
+                72.5 624.5
+                L79 624.5 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M79, 621.5 L87, 624.5 L79, 627.5 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M68.5, 110 L68.5 669 Q68.5 673
+                72.5 673
+                L79 673 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M79, 670 L87, 673 L79, 676 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M68.5, 110 L68.5 717.5 Q68.5 721.5
+                72.5 721.5
+                L79 721.5 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M79, 718.5 L87, 721.5 L79, 724.5 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M68.5, 110 L68.5 766 Q68.5 770
+                72.5 770
+                L79 770 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M79, 767 L87, 770 L79, 773 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M68.5, 110 L68.5 829.5 Q68.5 833.5
+                72.5 833.5
+                L79 833.5 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M79, 830.5 L87, 833.5 L79, 836.5 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M117, 863.5 L117 899.5 Q117 903.5
+                121 903.5
+                L129 903.5 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M129, 900.5 L137, 903.5 L129, 906.5 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M167, 933.5 L167 954.5 Q167 958.5
+                171 958.5
+                L179 958.5 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M179, 955.5 L187, 958.5 L179, 961.5 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M167, 933.5 L167 1003 Q167 1007
+                171 1007
+                L179 1007 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M179, 1004 L187, 1007 L179, 1010 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M167, 933.5 L167 1051.5 Q167 1055.5
+                171 1055.5
+                L179 1055.5 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M179, 1052.5 L187, 1055.5 L179, 1058.5 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M167, 933.5 L167 1100 Q167 1104
+                171 1104
+                L179 1104 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M179, 1101 L187, 1104 L179, 1107 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M167, 933.5 L167 1163.5 Q167 1167.5
+                171 1167.5
+                L179 1167.5 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M179, 1164.5 L187, 1167.5 L179, 1170.5 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M217, 1197.5 L217 1218.5 Q217 1222.5
+                221 1222.5
+                L229 1222.5 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M229, 1219.5 L237, 1222.5 L229, 1225.5 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M68.5, 110 L68.5 1268.5 Q68.5 1272.5
+                72.5 1272.5
+                L79 1272.5 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M79, 1269.5 L87, 1272.5 L79, 1275.5 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M68.5, 110 L68.5 1317 Q68.5 1321
+                72.5 1321
+                L79 1321 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M79, 1318 L87, 1321 L79, 1324 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M68.5, 110 L68.5 1365.5 Q68.5 1369.5
+                72.5 1369.5
+                L79 1369.5 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M79, 1366.5 L87, 1369.5 L79, 1372.5 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M68.5, 110 L68.5 1429 Q68.5 1433
+                72.5 1433
+                L79 1433 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M79, 1430 L87, 1433 L79, 1436 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M117, 1463 L117 1499 Q117 1503
+                121 1503
+                L129 1503 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M129, 1500 L137, 1503 L129, 1506 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M167, 1533 L167 1569 Q167 1573
+                171 1573
+                L179 1573 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M179, 1570 L187, 1573 L179, 1576 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M217, 1603 L217 1624 Q217 1628
+                221 1628
+                L229 1628 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M229, 1625 L237, 1628 L229, 1631 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M217, 1603 L217 1672.5 Q217 1676.5
+                221 1676.5
+                L229 1676.5 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M229, 1673.5 L237, 1676.5 L229, 1679.5 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M167, 1533 L167 1722.5 Q167 1726.5
+                171 1726.5
+                L179 1726.5 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M179, 1723.5 L187, 1726.5 L179, 1729.5 Z" 
+        fill="#333" />
+            </g>
+            </svg>

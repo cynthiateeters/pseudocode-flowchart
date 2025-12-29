@@ -1,0 +1,19 @@
+// ================================================
+// Topic: Sequential execution
+// File: sequence.pseudo
+// ================================================
+// Learning objectives:
+// - Understand programs execute one step at a time
+// - BEGIN/END structure
+// - DISPLAY for output
+// ================================================
+
+// The simplest program - just sequential steps
+// Each line runs in order from top to bottom
+
+BEGIN
+    DISPLAY "Step 1: Wake up"
+    DISPLAY "Step 2: Brush teeth"
+    DISPLAY "Step 3: Eat breakfast"
+    DISPLAY "Step 4: Go to school"
+END

@@ -1,0 +1,10 @@
+[build]
+  # No build command needed - static files only
+  command = ""
+  # Publish the live-editor directory
+  publish = "docs/live-editor"
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    Cache-Control = "public, max-age=3600"

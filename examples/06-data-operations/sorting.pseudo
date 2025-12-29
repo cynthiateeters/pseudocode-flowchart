@@ -1,0 +1,53 @@
+// ================================================
+// Topic: Sorting algorithms
+// File: sorting.pseudo
+// ================================================
+// Learning objectives:
+// - Bubble sort algorithm
+// - Nested loops for comparison
+// - Swapping values
+// ================================================
+
+// Bubble Sort: Compare adjacent pairs and swap if out of order
+// Repeat until no swaps needed
+
+FUNCTION bubbleSort (numbers, size)
+BEGIN
+    SET swapped = true
+
+    // Keep looping until no swaps happen
+    WHILE swapped = true
+        SET swapped = false
+
+        // Compare each pair of adjacent elements
+        FOR i = 0 TO size - 2 STEP 1
+            IF numbers[i] > numbers[i + 1] THEN
+                // Swap the two elements
+                SET temp = numbers[i]
+                SET numbers[i] = numbers[i + 1]
+                SET numbers[i + 1] = temp
+                SET swapped = true
+            ENDIF
+        NEXT i
+    ENDWHILE
+
+    RETURN numbers
+END
+
+// Main program to test sorting
+BEGIN
+    DISPLAY "Bubble Sort Demo"
+
+    // Create an unsorted array
+    SET myList[0] = 64
+    SET myList[1] = 34
+    SET myList[2] = 25
+    SET myList[3] = 12
+    SET myList[4] = 22
+
+    DISPLAY "Before sorting: 64, 34, 25, 12, 22"
+
+    SET sortedList = CALL bubbleSort(myList, 5)
+
+    DISPLAY "After sorting: 12, 22, 25, 34, 64"
+END

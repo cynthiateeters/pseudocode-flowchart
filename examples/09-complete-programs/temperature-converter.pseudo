@@ -1,0 +1,41 @@
+// ================================================
+// Topic: Temperature converter
+// File: temperature-converter.pseudo
+// ================================================
+// Learning objectives:
+// - Complete working program
+// - Menu-driven interface
+// - Mathematical formulas
+// ================================================
+
+// Convert between Fahrenheit and Celsius
+
+BEGIN
+    DISPLAY "=== Temperature Converter ==="
+    DISPLAY ""
+    DISPLAY "1. Fahrenheit to Celsius"
+    DISPLAY "2. Celsius to Fahrenheit"
+    DISPLAY ""
+    DISPLAY "Enter your choice (1 or 2):"
+    INPUT choice
+
+    IF choice = 1 THEN
+        DISPLAY "Enter temperature in Fahrenheit:"
+        INPUT fahrenheit
+        SET celsius = fahrenheit - 32
+        SET celsius = celsius * 5
+        SET celsius = celsius / 9
+        DISPLAY fahrenheit + " F = " + celsius + " C"
+    ELSEIF choice = 2 THEN
+        DISPLAY "Enter temperature in Celsius:"
+        INPUT celsius
+        SET fahrenheit = celsius * 9
+        SET fahrenheit = fahrenheit / 5
+        SET fahrenheit = fahrenheit + 32
+        DISPLAY celsius + " C = " + fahrenheit + " F"
+    ELSE
+        DISPLAY "Invalid choice!"
+    ENDIF
+
+    DISPLAY "Thank you for using Temperature Converter!"
+END

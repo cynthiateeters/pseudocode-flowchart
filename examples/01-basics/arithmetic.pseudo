@@ -1,0 +1,29 @@
+// ================================================
+// Topic: Arithmetic operations
+// File: arithmetic.pseudo
+// ================================================
+// Learning objectives:
+// - Variables and SET statements
+// - Basic math operators: + - * /
+// - Order of operations
+// ================================================
+
+// Simple math calculations without conditionals
+
+BEGIN
+    // Store numbers in variables
+    SET price = 25
+    SET quantity = 4
+
+    // Calculate the total
+    SET total = price * quantity
+    DISPLAY "Total cost: " + total
+
+    // Calculate with tax
+    SET taxRate = 0.08
+    SET tax = total * taxRate
+    SET grandTotal = total + tax
+
+    DISPLAY "Tax: " + tax
+    DISPLAY "Grand total: " + grandTotal
+END

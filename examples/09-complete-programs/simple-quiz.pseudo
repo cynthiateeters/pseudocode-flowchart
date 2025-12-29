@@ -1,0 +1,63 @@
+// ================================================
+// Topic: Simple quiz game
+// File: simple-quiz.pseudo
+// ================================================
+// Learning objectives:
+// - Complete working program
+// - Score tracking (counter pattern)
+// - Multiple questions with feedback
+// ================================================
+
+// A simple 3-question quiz with scoring
+
+BEGIN
+    DISPLAY "=== Quick Quiz ==="
+    DISPLAY ""
+    SET score = 0
+
+    // Question 1
+    DISPLAY "Question 1: What is 5 + 3?"
+    INPUT answer1
+    IF answer1 = 8 THEN
+        DISPLAY "Correct!"
+        SET score = score + 1
+    ELSE
+        DISPLAY "Wrong. The answer is 8."
+    ENDIF
+
+    // Question 2
+    DISPLAY ""
+    DISPLAY "Question 2: What color is the sky?"
+    DISPLAY "(Enter: blue)"
+    INPUT answer2
+    IF answer2 = "blue" THEN
+        DISPLAY "Correct!"
+        SET score = score + 1
+    ELSE
+        DISPLAY "Wrong. The answer is blue."
+    ENDIF
+
+    // Question 3
+    DISPLAY ""
+    DISPLAY "Question 3: How many days in a week?"
+    INPUT answer3
+    IF answer3 = 7 THEN
+        DISPLAY "Correct!"
+        SET score = score + 1
+    ELSE
+        DISPLAY "Wrong. The answer is 7."
+    ENDIF
+
+    // Show final score
+    DISPLAY ""
+    DISPLAY "=== Quiz Complete ==="
+    DISPLAY "Your score: " + score + " out of 3"
+
+    IF score = 3 THEN
+        DISPLAY "Perfect score! Great job!"
+    ELSEIF score >= 2 THEN
+        DISPLAY "Good work!"
+    ELSE
+        DISPLAY "Keep practicing!"
+    ENDIF
+END
