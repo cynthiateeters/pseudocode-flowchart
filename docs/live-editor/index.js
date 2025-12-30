@@ -110,6 +110,46 @@ editor.on('change', function() {
 // Initial render
 generateFlowchart(defaultCode);
 
+// Example selector dropdown
+const exampleSelect = document.getElementById('example-select');
+
+// Populate dropdown with examples from bundled data
+if (window.PSEUDOCODE_EXAMPLES) {
+    Object.entries(window.PSEUDOCODE_EXAMPLES).forEach(function([catId, category]) {
+        const optgroup = document.createElement('optgroup');
+        optgroup.label = category.name;
+
+        Object.entries(category.files).forEach(function([filename, file]) {
+            const option = document.createElement('option');
+            option.value = catId + '/' + filename;
+            option.textContent = file.name;
+            optgroup.appendChild(option);
+        });
+
+        exampleSelect.appendChild(optgroup);
+    });
+}
+
+// Handle example selection
+exampleSelect.addEventListener('change', function() {
+    const value = this.value;
+    if (!value) return;
+
+    const parts = value.split('/');
+    const catId = parts[0];
+    const filename = parts[1];
+
+    var category = window.PSEUDOCODE_EXAMPLES[catId];
+    if (category && category.files[filename]) {
+        var content = category.files[filename].content;
+        editor.setValue(content);
+        generateFlowchart(content);
+    }
+
+    // Reset dropdown to placeholder
+    this.value = '';
+});
+
 // Download button
 document.getElementById('download-btn').addEventListener('click', function(event) {
     event.preventDefault();

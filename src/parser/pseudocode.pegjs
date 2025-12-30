@@ -99,22 +99,34 @@ WhileLoop
 
 // FOR loop: FOR i = start TO end STEP step ... NEXT i
 ForLoop
-  = "FOR"i _ variable:Identifier _ "=" _ start:Value _ "TO"i _ end:Value step:StepClause? _ statements:Statement* _ "NEXT"i _ Identifier _
+  = "FOR"i _ variable:Identifier _ "=" _ start:ForBoundExpr _ "TO"i _ end:ForBoundExpr step:StepClause? _ statements:Statement* _ "NEXT"i _ Identifier _
     {
       const stepText = step ? ' step ' + step : '';
       return node('Loop', 'for ' + variable + ' = ' + start + ' to ' + end + stepText, statements);
     }
-  / "FOR"i _ variable:Identifier _ "FROM"i _ start:Value _ "TO"i _ end:Value step:StepClause? _ ("DO"i _)? statements:Statement* _ ("ENDFOR"i / "END"i _ "FOR"i) _
+  / "FOR"i _ variable:Identifier _ "FROM"i _ start:ForBoundExpr _ "TO"i _ end:ForBoundExpr step:StepClause? _ ("DO"i _)? statements:Statement* _ ("ENDFOR"i / "END"i _ "FOR"i) _
     {
       const stepText = step ? ' step ' + step : '';
       return node('Loop', 'for ' + variable + ' = ' + start + ' to ' + end + stepText, statements);
     }
+
+// Expression for FOR loop bounds - stops at TO, STEP, DO, or newline
+ForBoundExpr
+  = chars:ForBoundPart+
+    { return chars.join('').trim(); }
+
+ForBoundPart
+  = StringLiteral
+  / ParenExpr
+  / ArrayAccess
+  / !("TO"i ![\w] / "STEP"i ![\w] / "DO"i ![\w]) char:[^ \t\n\r\(\)\[\]] { return char; }
+  / [ \t]+ { return ' '; }
 
 StepClause
-  = _ "STEP"i _ value:SignedValue { return value; }
+  = _ "STEP"i _ value:StepValue { return value; }
 
-SignedValue
-  = sign:"-"? num:Number { return sign ? sign + num : num; }
+StepValue
+  = sign:"-"? _ num:Number { return sign ? sign + num : num; }
 
 // REPEAT/UNTIL loop
 RepeatLoop
@@ -174,8 +186,27 @@ WriteExpressionPart
 // ============================================
 
 ReturnStatement
-  = "RETURN"i _ value:Expression? _
-    { return node('ReturnStatement', 'return' + (value ? ' ' + value : '')); }
+  = "RETURN"i __ value:ReturnValue _
+    { return node('ReturnStatement', 'return ' + value); }
+  / "RETURN"i _
+    { return node('ReturnStatement', 'return'); }
+
+// Return value - stops at newline
+ReturnValue
+  = chars:ReturnValuePart+
+    { return chars.join('').trim(); }
+
+ReturnValuePart
+  = CallExpression
+  / ParenExpr
+  / StringLiteral
+  / ArrayLiteral
+  / ArrayAccess
+  / [^\n\r\(\)\[\]] { return text(); }
+
+// Horizontal whitespace only (no newlines)
+__
+  = [ \t]+
 
 BreakStatement
   = "BREAK"i _
@@ -224,6 +255,7 @@ ExpressionPart
   = CallExpression
   / ParenExpr
   / StringLiteral
+  / ArrayLiteral
   / [^,\n\r\(\)\[\]"] { return text(); }
   / ArrayAccess
 
@@ -234,6 +266,19 @@ CallExpression
 ParenExpr
   = "(" _ inner:Expression _ ")"
     { return '(' + inner + ')'; }
+
+// Array literal: [value, value, value] or []
+ArrayLiteral
+  = "[" _ "]"
+    { return '[]'; }
+  / "[" _ first:ArrayElement rest:(_ "," _ ArrayElement)* _ "]"
+    { return '[' + [first, ...rest.map(r => r[3])].join(', ') + ']'; }
+
+ArrayElement
+  = StringLiteral
+  / Number
+  / BooleanLiteral
+  / Identifier
 
 ArrayAccess
   = "[" _ inner:Expression _ "]"

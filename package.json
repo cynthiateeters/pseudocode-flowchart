@@ -8,7 +8,8 @@
   },
   "scripts": {
     "build:parser": "peggy src/parser/pseudocode.pegjs --output src/parser/parser.js",
-    "build": "npm run build:parser && webpack --mode production",
+    "build:examples": "node build-examples.js",
+    "build": "npm run build:parser && webpack --mode production && npm run build:examples && cp dist/pseudocode-flowchart.js docs/live-editor/",
     "dev": "npm run build:parser && webpack --mode development --watch"
   },
   "keywords": [
