@@ -1,0 +1,1689 @@
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+                <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" 
+                width="666" height="3936" shape-rendering="optimizeSpeed">
+                
+            <g>
+                <rect x="50" y="80"
+            width="291.79999999999995" height="30"
+            style="fill:#a5d6a7; stroke:#444; stroke-width:1" />
+                    
+                <line x1="60" y1="80" x2="60" y2="110"
+                style="fill:#a5d6a7; stroke:#444; stroke-width:1" />
+                <line x1="331.79999999999995" y1="80" x2="331.79999999999995" y2="110"
+                style="fill:#a5d6a7; stroke:#444; stroke-width:1" />
+             
+                <title>RunPipeline(commitHash, branch)</title>
+            <text x="75" y="100"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="75" y="100">RunPipeline(commitHash, branch)</tspan>
+            </text>
+                
+            </g>
+                <g>
+                   <rect x="87" y="128.5"
+            width="443.4" height="30"
+            rx="3" ry="3"
+            style="fill:#90caf9; stroke:#444; stroke-width:1" />
+                   <title>output &quot;Starting pipeline for &quot; + branch + &quot; at &quot; + commitHash</title>
+            <text x="102" y="148.5"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="102" y="148.5">output &quot;Starting pipeline for &quot; + branch + &quot; at &quot; ...</tspan>
+            </text>
+                   
+                   
+                </g>
+                <g>
+                   <rect x="87" y="177"
+            width="271.79999999999995" height="30"
+            rx="3" ry="3"
+            style="fill:#90caf9; stroke:#444; stroke-width:1" />
+                   <title>pipeline.id ← call GenerateId()</title>
+            <text x="102" y="197"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="102" y="197">pipeline.id ← call GenerateId()</tspan>
+            </text>
+                   
+                   
+                </g>
+                <g>
+                   <rect x="87" y="225.5"
+            width="240.6" height="30"
+            rx="3" ry="3"
+            style="fill:#90caf9; stroke:#444; stroke-width:1" />
+                   <title>pipeline.status ← &quot;running&quot;</title>
+            <text x="102" y="245.5"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="102" y="245.5">pipeline.status ← &quot;running&quot;</tspan>
+            </text>
+                   
+                   
+                </g>
+                <g>
+                   <rect x="87" y="274"
+            width="357.59999999999997" height="30"
+            rx="3" ry="3"
+            style="fill:#90caf9; stroke:#444; stroke-width:1" />
+                   <title>pipeline.startTime ← call GetCurrentTime()</title>
+            <text x="102" y="294"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="102" y="294">pipeline.startTime ← call GetCurrentTime()</tspan>
+            </text>
+                   
+                   
+                </g>
+                <g>
+                   <rect x="87" y="322.5"
+            width="349.8" height="30"
+            rx="3" ry="3"
+            style="fill:#90caf9; stroke:#444; stroke-width:1" />
+                   <title>output &quot;Stage 1: Building application...&quot;</title>
+            <text x="102" y="342.5"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="102" y="342.5">output &quot;Stage 1: Building application...&quot;</tspan>
+            </text>
+                   
+                   
+                </g>
+                <g>
+                   <rect x="87" y="371"
+            width="334.2" height="30"
+            rx="3" ry="3"
+            style="fill:#90caf9; stroke:#444; stroke-width:1" />
+                   <title>buildResult ← call RunBuild(commitHash)</title>
+            <text x="102" y="391"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="102" y="391">buildResult ← call RunBuild(commitHash)</tspan>
+            </text>
+                   
+                   
+                </g><g>
+            <rect x="117" y="434.5"
+            width="239.39999999999998" height="30"
+            rx="3" ry="3"
+            style="fill:#ce93d8; stroke:#444; stroke-width:1" />                
+            <polygon points="87,449.5 117,419.5 147,449.5 117,479.5"
+            style="fill:#ce93d8; stroke:#444; stroke-width:1" />
+            <title>NOT buildResult.success</title>
+            <text x="162" y="454.5"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="162" y="454.5">NOT buildResult.success</tspan>
+            </text>
+            
+            <text x="109.2" y="454.5"
+        font-family="monospace" font-size="13" fill="#222">if</text> <text x="124.8" y="481.45"
+        font-family="monospace" font-size="13" fill="#222">+</text> 
+        </g>
+                <g>
+                   <rect x="137" y="489.5"
+            width="232.79999999999998" height="30"
+            rx="3" ry="3"
+            style="fill:#90caf9; stroke:#444; stroke-width:1" />
+                   <title>pipeline.status ← &quot;failed&quot;</title>
+            <text x="152" y="509.5"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="152" y="509.5">pipeline.status ← &quot;failed&quot;</tspan>
+            </text>
+                   
+                   
+                </g>
+                <g>
+                   <rect x="137" y="538"
+            width="264" height="30"
+            rx="3" ry="3"
+            style="fill:#90caf9; stroke:#444; stroke-width:1" />
+                   <title>pipeline.failedStage ← &quot;build&quot;</title>
+            <text x="152" y="558"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="152" y="558">pipeline.failedStage ← &quot;build&quot;</tspan>
+            </text>
+                   
+                   
+                </g>
+                <g>
+                   <rect x="137" y="586.5"
+            width="443.4" height="30"
+            rx="2" ry="2"
+            style="fill:#C5E1A5; stroke:#444; stroke-width:1" />
+                   <title>call NotifyTeam(&quot;Build failed: &quot; + buildResult.error)</title>
+            <text x="152" y="606.5"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="152" y="606.5">call NotifyTeam(&quot;Build failed: &quot; + buildResult.err...</tspan>
+            </text>
+                   
+                   
+                </g>
+            <g>
+                <rect x="137" y="635"
+            width="193.79999999999998" height="30"
+            rx="3" ry="3"
+            style="fill:#90caf9; stroke:#444; stroke-width:1" />
+                
+                <line x1="330.79999999999995" y1="645" x2="335.79999999999995" y2="645"
+                style="fill:#a5d6a7; stroke:#444; stroke-width:1" />
+                
+                <line x1="330.79999999999995" y1="655" x2="335.79999999999995" y2="655"
+                style="fill:#a5d6a7; stroke:#444; stroke-width:1" />
+
+                <path d="M335.79999999999995, 639 L351.79999999999995, 650 L335.79999999999995, 661 Z" 
+        fill="#a5d6a7" stroke="#444" stroke-width="1" />
+                             
+                <title>return &quot;build_failed&quot;</title>
+            <text x="152" y="655"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="152" y="655">return &quot;build_failed&quot;</tspan>
+            </text>
+                
+            </g>
+                <g>
+                   <rect x="87" y="685"
+            width="404.4" height="30"
+            rx="3" ry="3"
+            style="fill:#90caf9; stroke:#444; stroke-width:1" />
+                   <title>pipeline.artifactPath ← buildResult.artifactPath</title>
+            <text x="102" y="705"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="102" y="705">pipeline.artifactPath ← buildResult.artifactPath</tspan>
+            </text>
+                   
+                   
+                </g>
+                <g>
+                   <rect x="87" y="733.5"
+            width="334.2" height="30"
+            rx="3" ry="3"
+            style="fill:#90caf9; stroke:#444; stroke-width:1" />
+                   <title>output &quot;Stage 2: Running unit tests...&quot;</title>
+            <text x="102" y="753.5"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="102" y="753.5">output &quot;Stage 2: Running unit tests...&quot;</tspan>
+            </text>
+                   
+                   
+                </g>
+                <g>
+                   <rect x="87" y="782"
+            width="443.4" height="30"
+            rx="3" ry="3"
+            style="fill:#90caf9; stroke:#444; stroke-width:1" />
+                   <title>unitResults ← call RunUnitTests(pipeline.artifactPath)</title>
+            <text x="102" y="802"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="102" y="802">unitResults ← call RunUnitTests(pipeline.artifactP...</tspan>
+            </text>
+                   
+                   
+                </g><g>
+            <rect x="117" y="845.5"
+            width="231.60000000000002" height="30"
+            rx="3" ry="3"
+            style="fill:#ce93d8; stroke:#444; stroke-width:1" />                
+            <polygon points="87,860.5 117,830.5 147,860.5 117,890.5"
+            style="fill:#ce93d8; stroke:#444; stroke-width:1" />
+            <title>unitResults.failed &gt; 0</title>
+            <text x="162" y="865.5"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="162" y="865.5">unitResults.failed &gt; 0</tspan>
+            </text>
+            
+            <text x="109.2" y="865.5"
+        font-family="monospace" font-size="13" fill="#222">if</text> <text x="124.8" y="892.45"
+        font-family="monospace" font-size="13" fill="#222">+</text> 
+        </g>
+                <g>
+                   <rect x="137" y="900.5"
+            width="201.6" height="30"
+            rx="3" ry="3"
+            style="fill:#90caf9; stroke:#444; stroke-width:1" />
+                   <title>output &quot;Failed tests:&quot;</title>
+            <text x="152" y="920.5"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="152" y="920.5">output &quot;Failed tests:&quot;</tspan>
+            </text>
+                   
+                   
+                </g><g>
+
+            <rect x="167" y="984"
+            width="348.59999999999997" height="30"
+            rx="3" ry="3"
+            style="fill:#b39ddb; stroke:#444; stroke-width:1" />
+            <polygon points="137,999 167,969 197,999 167,1029"
+            style="fill:#b39ddb; stroke:#444; stroke-width:1" />
+                
+            <title>for each test in unitResults.failures</title>
+            <text x="212" y="1004"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="212" y="1004">for each test in unitResults.failures</tspan>
+            </text>
+            
+            <text x="155.3" y="1004"
+        font-family="monospace" font-size="13" fill="#222">for</text>
+        </g>
+                <g>
+                   <rect x="187" y="1039"
+            width="381" height="30"
+            rx="3" ry="3"
+            style="fill:#90caf9; stroke:#444; stroke-width:1" />
+                   <title>output &quot;  - &quot; + test.name + &quot;: &quot; + test.error</title>
+            <text x="202" y="1059"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="202" y="1059">output &quot;  - &quot; + test.name + &quot;: &quot; + test.error</tspan>
+            </text>
+                   
+                   
+                </g>
+                <g>
+                   <rect x="137" y="1087.5"
+            width="232.79999999999998" height="30"
+            rx="3" ry="3"
+            style="fill:#90caf9; stroke:#444; stroke-width:1" />
+                   <title>pipeline.status ← &quot;failed&quot;</title>
+            <text x="152" y="1107.5"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="152" y="1107.5">pipeline.status ← &quot;failed&quot;</tspan>
+            </text>
+                   
+                   
+                </g>
+                <g>
+                   <rect x="137" y="1136"
+            width="303" height="30"
+            rx="3" ry="3"
+            style="fill:#90caf9; stroke:#444; stroke-width:1" />
+                   <title>pipeline.failedStage ← &quot;unit_tests&quot;</title>
+            <text x="152" y="1156"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="152" y="1156">pipeline.failedStage ← &quot;unit_tests&quot;</tspan>
+            </text>
+                   
+                   
+                </g>
+                <g>
+                   <rect x="137" y="1184.5"
+            width="310.8" height="30"
+            rx="2" ry="2"
+            style="fill:#C5E1A5; stroke:#444; stroke-width:1" />
+                   <title>call NotifyTeam(&quot;Unit tests failed&quot;)</title>
+            <text x="152" y="1204.5"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="152" y="1204.5">call NotifyTeam(&quot;Unit tests failed&quot;)</tspan>
+            </text>
+                   
+                   
+                </g>
+            <g>
+                <rect x="137" y="1233"
+            width="193.79999999999998" height="30"
+            rx="3" ry="3"
+            style="fill:#90caf9; stroke:#444; stroke-width:1" />
+                
+                <line x1="330.79999999999995" y1="1243" x2="335.79999999999995" y2="1243"
+                style="fill:#a5d6a7; stroke:#444; stroke-width:1" />
+                
+                <line x1="330.79999999999995" y1="1253" x2="335.79999999999995" y2="1253"
+                style="fill:#a5d6a7; stroke:#444; stroke-width:1" />
+
+                <path d="M335.79999999999995, 1237 L351.79999999999995, 1248 L335.79999999999995, 1259 Z" 
+        fill="#a5d6a7" stroke="#444" stroke-width="1" />
+                             
+                <title>return &quot;tests_failed&quot;</title>
+            <text x="152" y="1253"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="152" y="1253">return &quot;tests_failed&quot;</tspan>
+            </text>
+                
+            </g>
+                <g>
+                   <rect x="87" y="1283"
+            width="443.4" height="30"
+            rx="3" ry="3"
+            style="fill:#90caf9; stroke:#444; stroke-width:1" />
+                   <title>output &quot;Unit tests: &quot; + unitResults.passed + &quot; passed&quot;</title>
+            <text x="102" y="1303"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="102" y="1303">output &quot;Unit tests: &quot; + unitResults.passed + &quot; pas...</tspan>
+            </text>
+                   
+                   
+                </g>
+                <g>
+                   <rect x="87" y="1331.5"
+            width="388.8" height="30"
+            rx="3" ry="3"
+            style="fill:#90caf9; stroke:#444; stroke-width:1" />
+                   <title>output &quot;Stage 3: Running integration tests...&quot;</title>
+            <text x="102" y="1351.5"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="102" y="1351.5">output &quot;Stage 3: Running integration tests...&quot;</tspan>
+            </text>
+                   
+                   
+                </g>
+                <g>
+                   <rect x="87" y="1380"
+            width="443.4" height="30"
+            rx="3" ry="3"
+            style="fill:#90caf9; stroke:#444; stroke-width:1" />
+                   <title>integrationResults ← call RunIntegrationTests(pipeline.artifactPath)</title>
+            <text x="102" y="1400"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="102" y="1400">integrationResults ← call RunIntegrationTests(pipe...</tspan>
+            </text>
+                   
+                   
+                </g><g>
+            <rect x="117" y="1443.5"
+            width="286.2" height="30"
+            rx="3" ry="3"
+            style="fill:#ce93d8; stroke:#444; stroke-width:1" />                
+            <polygon points="87,1458.5 117,1428.5 147,1458.5 117,1488.5"
+            style="fill:#ce93d8; stroke:#444; stroke-width:1" />
+            <title>integrationResults.failed &gt; 0</title>
+            <text x="162" y="1463.5"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="162" y="1463.5">integrationResults.failed &gt; 0</tspan>
+            </text>
+            
+            <text x="109.2" y="1463.5"
+        font-family="monospace" font-size="13" fill="#222">if</text> <text x="124.8" y="1490.45"
+        font-family="monospace" font-size="13" fill="#222">+</text> 
+        </g>
+                <g>
+                   <rect x="137" y="1498.5"
+            width="232.79999999999998" height="30"
+            rx="3" ry="3"
+            style="fill:#90caf9; stroke:#444; stroke-width:1" />
+                   <title>pipeline.status ← &quot;failed&quot;</title>
+            <text x="152" y="1518.5"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="152" y="1518.5">pipeline.status ← &quot;failed&quot;</tspan>
+            </text>
+                   
+                   
+                </g>
+                <g>
+                   <rect x="137" y="1547"
+            width="357.59999999999997" height="30"
+            rx="3" ry="3"
+            style="fill:#90caf9; stroke:#444; stroke-width:1" />
+                   <title>pipeline.failedStage ← &quot;integration_tests&quot;</title>
+            <text x="152" y="1567"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="152" y="1567">pipeline.failedStage ← &quot;integration_tests&quot;</tspan>
+            </text>
+                   
+                   
+                </g>
+                <g>
+                   <rect x="137" y="1595.5"
+            width="365.4" height="30"
+            rx="2" ry="2"
+            style="fill:#C5E1A5; stroke:#444; stroke-width:1" />
+                   <title>call NotifyTeam(&quot;Integration tests failed&quot;)</title>
+            <text x="152" y="1615.5"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="152" y="1615.5">call NotifyTeam(&quot;Integration tests failed&quot;)</tspan>
+            </text>
+                   
+                   
+                </g>
+            <g>
+                <rect x="137" y="1644"
+            width="193.79999999999998" height="30"
+            rx="3" ry="3"
+            style="fill:#90caf9; stroke:#444; stroke-width:1" />
+                
+                <line x1="330.79999999999995" y1="1654" x2="335.79999999999995" y2="1654"
+                style="fill:#a5d6a7; stroke:#444; stroke-width:1" />
+                
+                <line x1="330.79999999999995" y1="1664" x2="335.79999999999995" y2="1664"
+                style="fill:#a5d6a7; stroke:#444; stroke-width:1" />
+
+                <path d="M335.79999999999995, 1648 L351.79999999999995, 1659 L335.79999999999995, 1670 Z" 
+        fill="#a5d6a7" stroke="#444" stroke-width="1" />
+                             
+                <title>return &quot;tests_failed&quot;</title>
+            <text x="152" y="1664"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="152" y="1664">return &quot;tests_failed&quot;</tspan>
+            </text>
+                
+            </g>
+                <g>
+                   <rect x="87" y="1694"
+            width="357.59999999999997" height="30"
+            rx="3" ry="3"
+            style="fill:#90caf9; stroke:#444; stroke-width:1" />
+                   <title>output &quot;Stage 4: Running security scan...&quot;</title>
+            <text x="102" y="1714"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="102" y="1714">output &quot;Stage 4: Running security scan...&quot;</tspan>
+            </text>
+                   
+                   
+                </g>
+                <g>
+                   <rect x="87" y="1742.5"
+            width="443.4" height="30"
+            rx="3" ry="3"
+            style="fill:#90caf9; stroke:#444; stroke-width:1" />
+                   <title>securityResults ← call RunSecurityScan(pipeline.artifactPath)</title>
+            <text x="102" y="1762.5"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="102" y="1762.5">securityResults ← call RunSecurityScan(pipeline.ar...</tspan>
+            </text>
+                   
+                   
+                </g><g>
+
+            <rect x="117" y="1826"
+            width="434.4" height="30"
+            rx="3" ry="3"
+            style="fill:#b39ddb; stroke:#444; stroke-width:1" />
+            <polygon points="87,1841 117,1811 147,1841 117,1871"
+            style="fill:#b39ddb; stroke:#444; stroke-width:1" />
+                
+            <title>for each vuln in securityResults.vulnerabilities</title>
+            <text x="162" y="1846"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="162" y="1846">for each vuln in securityResults.vulnerabilities</tspan>
+            </text>
+            
+            <text x="105.3" y="1846"
+        font-family="monospace" font-size="13" fill="#222">for</text>
+        </g><g>
+            <rect x="167" y="1896"
+            width="473.4" height="30"
+            rx="3" ry="3"
+            style="fill:#ce93d8; stroke:#444; stroke-width:1" />                
+            <polygon points="137,1911 167,1881 197,1911 167,1941"
+            style="fill:#ce93d8; stroke:#444; stroke-width:1" />
+            <title>vuln.severity = &quot;critical&quot; OR vuln.severity = &quot;high&quot;</title>
+            <text x="212" y="1916"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="212" y="1916">vuln.severity = &quot;critical&quot; OR vuln.severity = &quot;hig...</tspan>
+            </text>
+            
+            <text x="159.2" y="1916"
+        font-family="monospace" font-size="13" fill="#222">if</text> <text x="174.8" y="1942.95"
+        font-family="monospace" font-size="13" fill="#222">+</text> 
+        </g>
+                <g>
+                   <rect x="187" y="1951"
+            width="443.4" height="30"
+            rx="3" ry="3"
+            style="fill:#90caf9; stroke:#444; stroke-width:1" />
+                   <title>output &quot;Critical vulnerability: &quot; + vuln.description</title>
+            <text x="202" y="1971"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="202" y="1971">output &quot;Critical vulnerability: &quot; + vuln.descripti...</tspan>
+            </text>
+                   
+                   
+                </g>
+                <g>
+                   <rect x="187" y="1999.5"
+            width="232.79999999999998" height="30"
+            rx="3" ry="3"
+            style="fill:#90caf9; stroke:#444; stroke-width:1" />
+                   <title>pipeline.status ← &quot;failed&quot;</title>
+            <text x="202" y="2019.5"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="202" y="2019.5">pipeline.status ← &quot;failed&quot;</tspan>
+            </text>
+                   
+                   
+                </g>
+                <g>
+                   <rect x="187" y="2048"
+            width="287.4" height="30"
+            rx="3" ry="3"
+            style="fill:#90caf9; stroke:#444; stroke-width:1" />
+                   <title>pipeline.failedStage ← &quot;security&quot;</title>
+            <text x="202" y="2068"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="202" y="2068">pipeline.failedStage ← &quot;security&quot;</tspan>
+            </text>
+                   
+                   
+                </g>
+                <g>
+                   <rect x="187" y="2096.5"
+            width="443.4" height="30"
+            rx="2" ry="2"
+            style="fill:#C5E1A5; stroke:#444; stroke-width:1" />
+                   <title>call NotifyTeam(&quot;Security scan found critical issues&quot;)</title>
+            <text x="202" y="2116.5"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="202" y="2116.5">call NotifyTeam(&quot;Security scan found critical issu...</tspan>
+            </text>
+                   
+                   
+                </g>
+            <g>
+                <rect x="187" y="2145"
+            width="217.2" height="30"
+            rx="3" ry="3"
+            style="fill:#90caf9; stroke:#444; stroke-width:1" />
+                
+                <line x1="404.2" y1="2155" x2="409.2" y2="2155"
+                style="fill:#a5d6a7; stroke:#444; stroke-width:1" />
+                
+                <line x1="404.2" y1="2165" x2="409.2" y2="2165"
+                style="fill:#a5d6a7; stroke:#444; stroke-width:1" />
+
+                <path d="M409.2, 2149 L425.2, 2160 L409.2, 2171 Z" 
+        fill="#a5d6a7" stroke="#444" stroke-width="1" />
+                             
+                <title>return &quot;security_failed&quot;</title>
+            <text x="202" y="2165"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="202" y="2165">return &quot;security_failed&quot;</tspan>
+            </text>
+                
+            </g><g>
+            <rect x="117" y="2210"
+            width="177" height="30"
+            rx="3" ry="3"
+            style="fill:#ce93d8; stroke:#444; stroke-width:1" />                
+            <polygon points="87,2225 117,2195 147,2225 117,2255"
+            style="fill:#ce93d8; stroke:#444; stroke-width:1" />
+            <title>branch = &quot;main&quot;</title>
+            <text x="162" y="2230"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="162" y="2230">branch = &quot;main&quot;</tspan>
+            </text>
+            
+            <text x="109.2" y="2230"
+        font-family="monospace" font-size="13" fill="#222">if</text> <text x="124.8" y="2256.95"
+        font-family="monospace" font-size="13" fill="#222">+</text> 
+        </g>
+                <g>
+                   <rect x="137" y="2265"
+            width="217.2" height="30"
+            rx="3" ry="3"
+            style="fill:#90caf9; stroke:#444; stroke-width:1" />
+                   <title>targetEnv ← &quot;production&quot;</title>
+            <text x="152" y="2285"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="152" y="2285">targetEnv ← &quot;production&quot;</tspan>
+            </text>
+                   
+                   
+                </g>
+                <g>
+                   <rect x="87" y="2315"
+            width="443.4" height="30"
+            rx="3" ry="3"
+            style="fill:#90caf9; stroke:#444; stroke-width:1" />
+                   <title>output &quot;Stage 5: Deploying to &quot; + targetEnv + &quot;...&quot;</title>
+            <text x="102" y="2335"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="102" y="2335">output &quot;Stage 5: Deploying to &quot; + targetEnv + &quot;......</tspan>
+            </text>
+                   
+                   
+                </g>
+                <g>
+                   <rect x="87" y="2363.5"
+            width="295.2" height="30"
+            rx="3" ry="3"
+            style="fill:#90caf9; stroke:#444; stroke-width:1" />
+                   <title>deployment.environment ← targetEnv</title>
+            <text x="102" y="2383.5"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="102" y="2383.5">deployment.environment ← targetEnv</tspan>
+            </text>
+                   
+                   
+                </g>
+                <g>
+                   <rect x="87" y="2412"
+            width="396.59999999999997" height="30"
+            rx="3" ry="3"
+            style="fill:#90caf9; stroke:#444; stroke-width:1" />
+                   <title>deployment.artifactPath ← pipeline.artifactPath</title>
+            <text x="102" y="2432"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="102" y="2432">deployment.artifactPath ← pipeline.artifactPath</tspan>
+            </text>
+                   
+                   
+                </g>
+                <g>
+                   <rect x="87" y="2460.5"
+            width="271.79999999999995" height="30"
+            rx="3" ry="3"
+            style="fill:#90caf9; stroke:#444; stroke-width:1" />
+                   <title>deployment.version ← commitHash</title>
+            <text x="102" y="2480.5"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="102" y="2480.5">deployment.version ← commitHash</tspan>
+            </text>
+                   
+                   
+                </g>
+                <g>
+                   <rect x="87" y="2509"
+            width="326.4" height="30"
+            rx="3" ry="3"
+            style="fill:#90caf9; stroke:#444; stroke-width:1" />
+                   <title>deployResult ← call Deploy(deployment)</title>
+            <text x="102" y="2529"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="102" y="2529">deployResult ← call Deploy(deployment)</tspan>
+            </text>
+                   
+                   
+                </g><g>
+            <rect x="117" y="2572.5"
+            width="247.2" height="30"
+            rx="3" ry="3"
+            style="fill:#ce93d8; stroke:#444; stroke-width:1" />                
+            <polygon points="87,2587.5 117,2557.5 147,2587.5 117,2617.5"
+            style="fill:#ce93d8; stroke:#444; stroke-width:1" />
+            <title>NOT deployResult.success</title>
+            <text x="162" y="2592.5"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="162" y="2592.5">NOT deployResult.success</tspan>
+            </text>
+            
+            <text x="109.2" y="2592.5"
+        font-family="monospace" font-size="13" fill="#222">if</text> <text x="124.8" y="2619.45"
+        font-family="monospace" font-size="13" fill="#222">+</text> 
+        </g>
+                <g>
+                   <rect x="137" y="2627.5"
+            width="420" height="30"
+            rx="3" ry="3"
+            style="fill:#90caf9; stroke:#444; stroke-width:1" />
+                   <title>output &quot;Deployment failed, initiating rollback...&quot;</title>
+            <text x="152" y="2647.5"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="152" y="2647.5">output &quot;Deployment failed, initiating rollback...&quot;</tspan>
+            </text>
+                   
+                   
+                </g>
+                <g>
+                   <rect x="137" y="2676"
+            width="217.2" height="30"
+            rx="2" ry="2"
+            style="fill:#C5E1A5; stroke:#444; stroke-width:1" />
+                   <title>call Rollback(targetEnv)</title>
+            <text x="152" y="2696"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="152" y="2696">call Rollback(targetEnv)</tspan>
+            </text>
+                   
+                   
+                </g>
+                <g>
+                   <rect x="137" y="2724.5"
+            width="232.79999999999998" height="30"
+            rx="3" ry="3"
+            style="fill:#90caf9; stroke:#444; stroke-width:1" />
+                   <title>pipeline.status ← &quot;failed&quot;</title>
+            <text x="152" y="2744.5"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="152" y="2744.5">pipeline.status ← &quot;failed&quot;</tspan>
+            </text>
+                   
+                   
+                </g>
+                <g>
+                   <rect x="137" y="2773"
+            width="271.79999999999995" height="30"
+            rx="3" ry="3"
+            style="fill:#90caf9; stroke:#444; stroke-width:1" />
+                   <title>pipeline.failedStage ← &quot;deploy&quot;</title>
+            <text x="152" y="2793"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="152" y="2793">pipeline.failedStage ← &quot;deploy&quot;</tspan>
+            </text>
+                   
+                   
+                </g>
+                <g>
+                   <rect x="137" y="2821.5"
+            width="443.4" height="30"
+            rx="2" ry="2"
+            style="fill:#C5E1A5; stroke:#444; stroke-width:1" />
+                   <title>call NotifyTeam(&quot;Deployment to &quot; + targetEnv + &quot; failed&quot;)</title>
+            <text x="152" y="2841.5"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="152" y="2841.5">call NotifyTeam(&quot;Deployment to &quot; + targetEnv + &quot; f...</tspan>
+            </text>
+                   
+                   
+                </g>
+            <g>
+                <rect x="137" y="2870"
+            width="201.6" height="30"
+            rx="3" ry="3"
+            style="fill:#90caf9; stroke:#444; stroke-width:1" />
+                
+                <line x1="338.6" y1="2880" x2="343.6" y2="2880"
+                style="fill:#a5d6a7; stroke:#444; stroke-width:1" />
+                
+                <line x1="338.6" y1="2890" x2="343.6" y2="2890"
+                style="fill:#a5d6a7; stroke:#444; stroke-width:1" />
+
+                <path d="M343.6, 2874 L359.6, 2885 L343.6, 2896 Z" 
+        fill="#a5d6a7" stroke="#444" stroke-width="1" />
+                             
+                <title>return &quot;deploy_failed&quot;</title>
+            <text x="152" y="2890"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="152" y="2890">return &quot;deploy_failed&quot;</tspan>
+            </text>
+                
+            </g>
+                <g>
+                   <rect x="87" y="2920"
+            width="147" height="30"
+            rx="3" ry="3"
+            style="fill:#90caf9; stroke:#444; stroke-width:1" />
+                   <title>healthy ← false</title>
+            <text x="102" y="2940"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="102" y="2940">healthy ← false</tspan>
+            </text>
+                   
+                   
+                </g>
+                <g>
+                   <rect x="87" y="2968.5"
+            width="123.6" height="30"
+            rx="3" ry="3"
+            style="fill:#90caf9; stroke:#444; stroke-width:1" />
+                   <title>attempts ← 0</title>
+            <text x="102" y="2988.5"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="102" y="2988.5">attempts ← 0</tspan>
+            </text>
+                   
+                   
+                </g><g>
+
+            <rect x="117" y="3052"
+            width="325.2" height="30"
+            rx="3" ry="3"
+            style="fill:#b39ddb; stroke:#444; stroke-width:1" />
+            <polygon points="87,3067 117,3037 147,3067 117,3097"
+            style="fill:#b39ddb; stroke:#444; stroke-width:1" />
+                
+            <title>while NOT healthy AND attempts &lt; 5</title>
+            <text x="162" y="3072"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="162" y="3072">while NOT healthy AND attempts &lt; 5</tspan>
+            </text>
+            
+            <text x="105.3" y="3072"
+        font-family="monospace" font-size="13" fill="#222">for</text>
+        </g>
+                <g>
+                   <rect x="137" y="3107"
+            width="209.4" height="30"
+            rx="3" ry="3"
+            style="fill:#90caf9; stroke:#444; stroke-width:1" />
+                   <title>attempts ← attempts + 1</title>
+            <text x="152" y="3127"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="152" y="3127">attempts ← attempts + 1</tspan>
+            </text>
+                   
+                   
+                </g>
+                <g>
+                   <rect x="137" y="3155.5"
+            width="310.8" height="30"
+            rx="3" ry="3"
+            style="fill:#90caf9; stroke:#444; stroke-width:1" />
+                   <title>health ← call CheckHealth(targetEnv)</title>
+            <text x="152" y="3175.5"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="152" y="3175.5">health ← call CheckHealth(targetEnv)</tspan>
+            </text>
+                   
+                   
+                </g><g>
+            <rect x="167" y="3219"
+            width="255" height="30"
+            rx="3" ry="3"
+            style="fill:#ce93d8; stroke:#444; stroke-width:1" />                
+            <polygon points="137,3234 167,3204 197,3234 167,3264"
+            style="fill:#ce93d8; stroke:#444; stroke-width:1" />
+            <title>health.status = &quot;healthy&quot;</title>
+            <text x="212" y="3239"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="212" y="3239">health.status = &quot;healthy&quot;</tspan>
+            </text>
+            
+            <text x="159.2" y="3239"
+        font-family="monospace" font-size="13" fill="#222">if</text> <text x="174.8" y="3265.95"
+        font-family="monospace" font-size="13" fill="#222">+</text> 
+        </g>
+                <g>
+                   <rect x="187" y="3274"
+            width="139.2" height="30"
+            rx="3" ry="3"
+            style="fill:#90caf9; stroke:#444; stroke-width:1" />
+                   <title>healthy ← true</title>
+            <text x="202" y="3294"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="202" y="3294">healthy ← true</tspan>
+            </text>
+                   
+                   
+                </g><g>
+            <rect x="117" y="3339"
+            width="145.8" height="30"
+            rx="3" ry="3"
+            style="fill:#ce93d8; stroke:#444; stroke-width:1" />                
+            <polygon points="87,3354 117,3324 147,3354 117,3384"
+            style="fill:#ce93d8; stroke:#444; stroke-width:1" />
+            <title>NOT healthy</title>
+            <text x="162" y="3359"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="162" y="3359">NOT healthy</tspan>
+            </text>
+            
+            <text x="109.2" y="3359"
+        font-family="monospace" font-size="13" fill="#222">if</text> <text x="124.8" y="3385.95"
+        font-family="monospace" font-size="13" fill="#222">+</text> 
+        </g>
+                <g>
+                   <rect x="137" y="3394"
+            width="388.8" height="30"
+            rx="3" ry="3"
+            style="fill:#90caf9; stroke:#444; stroke-width:1" />
+                   <title>output &quot;Health checks failed, rolling back...&quot;</title>
+            <text x="152" y="3414"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="152" y="3414">output &quot;Health checks failed, rolling back...&quot;</tspan>
+            </text>
+                   
+                   
+                </g>
+                <g>
+                   <rect x="137" y="3442.5"
+            width="217.2" height="30"
+            rx="2" ry="2"
+            style="fill:#C5E1A5; stroke:#444; stroke-width:1" />
+                   <title>call Rollback(targetEnv)</title>
+            <text x="152" y="3462.5"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="152" y="3462.5">call Rollback(targetEnv)</tspan>
+            </text>
+                   
+                   
+                </g>
+                <g>
+                   <rect x="137" y="3491"
+            width="232.79999999999998" height="30"
+            rx="3" ry="3"
+            style="fill:#90caf9; stroke:#444; stroke-width:1" />
+                   <title>pipeline.status ← &quot;failed&quot;</title>
+            <text x="152" y="3511"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="152" y="3511">pipeline.status ← &quot;failed&quot;</tspan>
+            </text>
+                   
+                   
+                </g>
+                <g>
+                   <rect x="137" y="3539.5"
+            width="443.4" height="30"
+            rx="2" ry="2"
+            style="fill:#C5E1A5; stroke:#444; stroke-width:1" />
+                   <title>call NotifyTeam(&quot;Deployment unhealthy, rolled back&quot;)</title>
+            <text x="152" y="3559.5"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="152" y="3559.5">call NotifyTeam(&quot;Deployment unhealthy, rolled back...</tspan>
+            </text>
+                   
+                   
+                </g>
+            <g>
+                <rect x="137" y="3588"
+            width="248.39999999999998" height="30"
+            rx="3" ry="3"
+            style="fill:#90caf9; stroke:#444; stroke-width:1" />
+                
+                <line x1="385.4" y1="3598" x2="390.4" y2="3598"
+                style="fill:#a5d6a7; stroke:#444; stroke-width:1" />
+                
+                <line x1="385.4" y1="3608" x2="390.4" y2="3608"
+                style="fill:#a5d6a7; stroke:#444; stroke-width:1" />
+
+                <path d="M390.4, 3592 L406.4, 3603 L390.4, 3614 Z" 
+        fill="#a5d6a7" stroke="#444" stroke-width="1" />
+                             
+                <title>return &quot;health_check_failed&quot;</title>
+            <text x="152" y="3608"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="152" y="3608">return &quot;health_check_failed&quot;</tspan>
+            </text>
+                
+            </g>
+                <g>
+                   <rect x="87" y="3638"
+            width="240.6" height="30"
+            rx="3" ry="3"
+            style="fill:#90caf9; stroke:#444; stroke-width:1" />
+                   <title>pipeline.status ← &quot;success&quot;</title>
+            <text x="102" y="3658"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="102" y="3658">pipeline.status ← &quot;success&quot;</tspan>
+            </text>
+                   
+                   
+                </g>
+                <g>
+                   <rect x="87" y="3686.5"
+            width="342" height="30"
+            rx="3" ry="3"
+            style="fill:#90caf9; stroke:#444; stroke-width:1" />
+                   <title>pipeline.endTime ← call GetCurrentTime()</title>
+            <text x="102" y="3706.5"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="102" y="3706.5">pipeline.endTime ← call GetCurrentTime()</tspan>
+            </text>
+                   
+                   
+                </g>
+                <g>
+                   <rect x="87" y="3735"
+            width="240.6" height="30"
+            rx="2" ry="2"
+            style="fill:#C5E1A5; stroke:#444; stroke-width:1" />
+                   <title>call SavePipeline(pipeline)</title>
+            <text x="102" y="3755"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="102" y="3755">call SavePipeline(pipeline)</tspan>
+            </text>
+                   
+                   
+                </g>
+                <g>
+                   <rect x="87" y="3783.5"
+            width="443.4" height="30"
+            rx="2" ry="2"
+            style="fill:#C5E1A5; stroke:#444; stroke-width:1" />
+                   <title>call NotifyTeam(&quot;Deployment to &quot; + targetEnv + &quot; successful!&quot;)</title>
+            <text x="102" y="3803.5"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="102" y="3803.5">call NotifyTeam(&quot;Deployment to &quot; + targetEnv + &quot; s...</tspan>
+            </text>
+                   
+                   
+                </g>
+                <g>
+                   <rect x="87" y="3832"
+            width="349.8" height="30"
+            rx="3" ry="3"
+            style="fill:#90caf9; stroke:#444; stroke-width:1" />
+                   <title>output &quot;Pipeline completed successfully!&quot;</title>
+            <text x="102" y="3852"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="102" y="3852">output &quot;Pipeline completed successfully!&quot;</tspan>
+            </text>
+                   
+                   
+                </g>
+            <g>
+                <rect x="87" y="3880.5"
+            width="154.8" height="30"
+            rx="3" ry="3"
+            style="fill:#90caf9; stroke:#444; stroke-width:1" />
+                
+                <line x1="241.8" y1="3890.5" x2="246.8" y2="3890.5"
+                style="fill:#a5d6a7; stroke:#444; stroke-width:1" />
+                
+                <line x1="241.8" y1="3900.5" x2="246.8" y2="3900.5"
+                style="fill:#a5d6a7; stroke:#444; stroke-width:1" />
+
+                <path d="M246.8, 3884.5 L262.8, 3895.5 L246.8, 3906.5 Z" 
+        fill="#a5d6a7" stroke="#444" stroke-width="1" />
+                             
+                <title>return &quot;success&quot;</title>
+            <text x="102" y="3900.5"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="102" y="3900.5">return &quot;success&quot;</tspan>
+            </text>
+                
+            </g>
+            <g>
+               <rect x="25" y="13.75"
+            width="84" height="24"
+            style="fill:#fff59d; stroke:#444; stroke-width:1" />
+               <circle cx="25" cy="25" r="15"
+        style="fill:#fff59d; stroke:#444; stroke-width:1" />
+               <title>start</title>
+            <text x="55" y="30"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="55" y="30">start</tspan>
+            </text>
+            </g>
+            <g>
+               <path d="M25, 40 L25 91 Q25 95
+                29 95
+                L42 95 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M42, 92 L50, 95 L42, 98 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M68.5, 110 L68.5 139.5 Q68.5 143.5
+                72.5 143.5
+                L79 143.5 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M79, 140.5 L87, 143.5 L79, 146.5 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M68.5, 110 L68.5 188 Q68.5 192
+                72.5 192
+                L79 192 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M79, 189 L87, 192 L79, 195 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M68.5, 110 L68.5 236.5 Q68.5 240.5
+                72.5 240.5
+                L79 240.5 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M79, 237.5 L87, 240.5 L79, 243.5 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M68.5, 110 L68.5 285 Q68.5 289
+                72.5 289
+                L79 289 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M79, 286 L87, 289 L79, 292 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M68.5, 110 L68.5 333.5 Q68.5 337.5
+                72.5 337.5
+                L79 337.5 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M79, 334.5 L87, 337.5 L79, 340.5 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M68.5, 110 L68.5 382 Q68.5 386
+                72.5 386
+                L79 386 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M79, 383 L87, 386 L79, 389 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M68.5, 110 L68.5 445.5 Q68.5 449.5
+                72.5 449.5
+                L79 449.5 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M79, 446.5 L87, 449.5 L79, 452.5 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M117, 479.5 L117 500.5 Q117 504.5
+                121 504.5
+                L129 504.5 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M129, 501.5 L137, 504.5 L129, 507.5 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M117, 479.5 L117 549 Q117 553
+                121 553
+                L129 553 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M129, 550 L137, 553 L129, 556 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M117, 479.5 L117 597.5 Q117 601.5
+                121 601.5
+                L129 601.5 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M129, 598.5 L137, 601.5 L129, 604.5 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M117, 479.5 L117 646 Q117 650
+                121 650
+                L129 650 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M129, 647 L137, 650 L129, 653 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M68.5, 110 L68.5 696 Q68.5 700
+                72.5 700
+                L79 700 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M79, 697 L87, 700 L79, 703 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M68.5, 110 L68.5 744.5 Q68.5 748.5
+                72.5 748.5
+                L79 748.5 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M79, 745.5 L87, 748.5 L79, 751.5 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M68.5, 110 L68.5 793 Q68.5 797
+                72.5 797
+                L79 797 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M79, 794 L87, 797 L79, 800 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M68.5, 110 L68.5 856.5 Q68.5 860.5
+                72.5 860.5
+                L79 860.5 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M79, 857.5 L87, 860.5 L79, 863.5 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M117, 890.5 L117 911.5 Q117 915.5
+                121 915.5
+                L129 915.5 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M129, 912.5 L137, 915.5 L129, 918.5 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M117, 890.5 L117 995 Q117 999
+                121 999
+                L129 999 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M129, 996 L137, 999 L129, 1002 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M167, 1029 L167 1050 Q167 1054
+                171 1054
+                L179 1054 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M179, 1051 L187, 1054 L179, 1057 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M568, 1054 L584 1054  Q588 1054
+                588 1050
+                L588 957 Q588 949
+                584 949
+                L175 949  Q167 949
+                167 953
+                L167 961"
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M164, 961 L167, 969 L170, 961 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M117, 890.5 L117 1098.5 Q117 1102.5
+                121 1102.5
+                L129 1102.5 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M129, 1099.5 L137, 1102.5 L129, 1105.5 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M117, 890.5 L117 1147 Q117 1151
+                121 1151
+                L129 1151 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M129, 1148 L137, 1151 L129, 1154 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M117, 890.5 L117 1195.5 Q117 1199.5
+                121 1199.5
+                L129 1199.5 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M129, 1196.5 L137, 1199.5 L129, 1202.5 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M117, 890.5 L117 1244 Q117 1248
+                121 1248
+                L129 1248 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M129, 1245 L137, 1248 L129, 1251 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M68.5, 110 L68.5 1294 Q68.5 1298
+                72.5 1298
+                L79 1298 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M79, 1295 L87, 1298 L79, 1301 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M68.5, 110 L68.5 1342.5 Q68.5 1346.5
+                72.5 1346.5
+                L79 1346.5 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M79, 1343.5 L87, 1346.5 L79, 1349.5 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M68.5, 110 L68.5 1391 Q68.5 1395
+                72.5 1395
+                L79 1395 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M79, 1392 L87, 1395 L79, 1398 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M68.5, 110 L68.5 1454.5 Q68.5 1458.5
+                72.5 1458.5
+                L79 1458.5 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M79, 1455.5 L87, 1458.5 L79, 1461.5 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M117, 1488.5 L117 1509.5 Q117 1513.5
+                121 1513.5
+                L129 1513.5 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M129, 1510.5 L137, 1513.5 L129, 1516.5 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M117, 1488.5 L117 1558 Q117 1562
+                121 1562
+                L129 1562 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M129, 1559 L137, 1562 L129, 1565 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M117, 1488.5 L117 1606.5 Q117 1610.5
+                121 1610.5
+                L129 1610.5 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M129, 1607.5 L137, 1610.5 L129, 1613.5 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M117, 1488.5 L117 1655 Q117 1659
+                121 1659
+                L129 1659 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M129, 1656 L137, 1659 L129, 1662 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M68.5, 110 L68.5 1705 Q68.5 1709
+                72.5 1709
+                L79 1709 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M79, 1706 L87, 1709 L79, 1712 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M68.5, 110 L68.5 1753.5 Q68.5 1757.5
+                72.5 1757.5
+                L79 1757.5 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M79, 1754.5 L87, 1757.5 L79, 1760.5 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M68.5, 110 L68.5 1837 Q68.5 1841
+                72.5 1841
+                L79 1841 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M79, 1838 L87, 1841 L79, 1844 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M117, 1871 L117 1907 Q117 1911
+                121 1911
+                L129 1911 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M129, 1908 L137, 1911 L129, 1914 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M167, 1941 L167 1962 Q167 1966
+                171 1966
+                L179 1966 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M179, 1963 L187, 1966 L179, 1969 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M167, 1941 L167 2010.5 Q167 2014.5
+                171 2014.5
+                L179 2014.5 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M179, 2011.5 L187, 2014.5 L179, 2017.5 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M167, 1941 L167 2059 Q167 2063
+                171 2063
+                L179 2063 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M179, 2060 L187, 2063 L179, 2066 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M167, 1941 L167 2107.5 Q167 2111.5
+                171 2111.5
+                L179 2111.5 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M179, 2108.5 L187, 2111.5 L179, 2114.5 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M167, 1941 L167 2156 Q167 2160
+                171 2160
+                L179 2160 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M179, 2157 L187, 2160 L179, 2163 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M425.2, 2160 L656.4 2160  Q660.4 2160
+                660.4 2156
+                L660.4 1799 Q660.4 1791
+                656.4 1791
+                L125 1791  Q117 1791
+                117 1795
+                L117 1803"
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M114, 1803 L117, 1811 L120, 1803 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M68.5, 110 L68.5 2221 Q68.5 2225
+                72.5 2225
+                L79 2225 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M79, 2222 L87, 2225 L79, 2228 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M117, 2255 L117 2276 Q117 2280
+                121 2280
+                L129 2280 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M129, 2277 L137, 2280 L129, 2283 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M68.5, 110 L68.5 2326 Q68.5 2330
+                72.5 2330
+                L79 2330 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M79, 2327 L87, 2330 L79, 2333 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M68.5, 110 L68.5 2374.5 Q68.5 2378.5
+                72.5 2378.5
+                L79 2378.5 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M79, 2375.5 L87, 2378.5 L79, 2381.5 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M68.5, 110 L68.5 2423 Q68.5 2427
+                72.5 2427
+                L79 2427 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M79, 2424 L87, 2427 L79, 2430 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M68.5, 110 L68.5 2471.5 Q68.5 2475.5
+                72.5 2475.5
+                L79 2475.5 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M79, 2472.5 L87, 2475.5 L79, 2478.5 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M68.5, 110 L68.5 2520 Q68.5 2524
+                72.5 2524
+                L79 2524 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M79, 2521 L87, 2524 L79, 2527 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M68.5, 110 L68.5 2583.5 Q68.5 2587.5
+                72.5 2587.5
+                L79 2587.5 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M79, 2584.5 L87, 2587.5 L79, 2590.5 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M117, 2617.5 L117 2638.5 Q117 2642.5
+                121 2642.5
+                L129 2642.5 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M129, 2639.5 L137, 2642.5 L129, 2645.5 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M117, 2617.5 L117 2687 Q117 2691
+                121 2691
+                L129 2691 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M129, 2688 L137, 2691 L129, 2694 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M117, 2617.5 L117 2735.5 Q117 2739.5
+                121 2739.5
+                L129 2739.5 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M129, 2736.5 L137, 2739.5 L129, 2742.5 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M117, 2617.5 L117 2784 Q117 2788
+                121 2788
+                L129 2788 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M129, 2785 L137, 2788 L129, 2791 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M117, 2617.5 L117 2832.5 Q117 2836.5
+                121 2836.5
+                L129 2836.5 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M129, 2833.5 L137, 2836.5 L129, 2839.5 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M117, 2617.5 L117 2881 Q117 2885
+                121 2885
+                L129 2885 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M129, 2882 L137, 2885 L129, 2888 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M68.5, 110 L68.5 2931 Q68.5 2935
+                72.5 2935
+                L79 2935 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M79, 2932 L87, 2935 L79, 2938 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M68.5, 110 L68.5 2979.5 Q68.5 2983.5
+                72.5 2983.5
+                L79 2983.5 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M79, 2980.5 L87, 2983.5 L79, 2986.5 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M68.5, 110 L68.5 3063 Q68.5 3067
+                72.5 3067
+                L79 3067 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M79, 3064 L87, 3067 L79, 3070 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M117, 3097 L117 3118 Q117 3122
+                121 3122
+                L129 3122 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M129, 3119 L137, 3122 L129, 3125 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M117, 3097 L117 3166.5 Q117 3170.5
+                121 3170.5
+                L129 3170.5 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M129, 3167.5 L137, 3170.5 L129, 3173.5 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M117, 3097 L117 3230 Q117 3234
+                121 3234
+                L129 3234 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M129, 3231 L137, 3234 L129, 3237 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M167, 3264 L167 3285 Q167 3289
+                171 3289
+                L179 3289 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M179, 3286 L187, 3289 L179, 3292 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M326.2, 3289 L463.8 3289  Q467.8 3289
+                467.8 3285
+                L467.8 3025 Q467.8 3017
+                463.8 3017
+                L125 3017  Q117 3017
+                117 3021
+                L117 3029"
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M114, 3029 L117, 3037 L120, 3029 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M68.5, 110 L68.5 3350 Q68.5 3354
+                72.5 3354
+                L79 3354 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M79, 3351 L87, 3354 L79, 3357 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M117, 3384 L117 3405 Q117 3409
+                121 3409
+                L129 3409 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M129, 3406 L137, 3409 L129, 3412 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M117, 3384 L117 3453.5 Q117 3457.5
+                121 3457.5
+                L129 3457.5 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M129, 3454.5 L137, 3457.5 L129, 3460.5 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M117, 3384 L117 3502 Q117 3506
+                121 3506
+                L129 3506 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M129, 3503 L137, 3506 L129, 3509 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M117, 3384 L117 3550.5 Q117 3554.5
+                121 3554.5
+                L129 3554.5 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M129, 3551.5 L137, 3554.5 L129, 3557.5 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M117, 3384 L117 3599 Q117 3603
+                121 3603
+                L129 3603 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M129, 3600 L137, 3603 L129, 3606 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M68.5, 110 L68.5 3649 Q68.5 3653
+                72.5 3653
+                L79 3653 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M79, 3650 L87, 3653 L79, 3656 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M68.5, 110 L68.5 3697.5 Q68.5 3701.5
+                72.5 3701.5
+                L79 3701.5 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M79, 3698.5 L87, 3701.5 L79, 3704.5 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M68.5, 110 L68.5 3746 Q68.5 3750
+                72.5 3750
+                L79 3750 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M79, 3747 L87, 3750 L79, 3753 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M68.5, 110 L68.5 3794.5 Q68.5 3798.5
+                72.5 3798.5
+                L79 3798.5 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M79, 3795.5 L87, 3798.5 L79, 3801.5 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M68.5, 110 L68.5 3843 Q68.5 3847
+                72.5 3847
+                L79 3847 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M79, 3844 L87, 3847 L79, 3850 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M68.5, 110 L68.5 3891.5 Q68.5 3895.5
+                72.5 3895.5
+                L79 3895.5 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M79, 3892.5 L87, 3895.5 L79, 3898.5 Z" 
+        fill="#333" />
+            </g>
+            </svg>

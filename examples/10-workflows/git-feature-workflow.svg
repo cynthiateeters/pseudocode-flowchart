@@ -1,0 +1,680 @@
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+                <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" 
+                width="554" height="1644" shape-rendering="optimizeSpeed">
+                
+            <g>
+                <rect x="50" y="80"
+            width="291.79999999999995" height="30"
+            style="fill:#a5d6a7; stroke:#444; stroke-width:1" />
+                    
+                <line x1="60" y1="80" x2="60" y2="110"
+                style="fill:#a5d6a7; stroke:#444; stroke-width:1" />
+                <line x1="331.79999999999995" y1="80" x2="331.79999999999995" y2="110"
+                style="fill:#a5d6a7; stroke:#444; stroke-width:1" />
+             
+                <title>GitFeatureWorkflow(featureName)</title>
+            <text x="75" y="100"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="75" y="100">GitFeatureWorkflow(featureName)</tspan>
+            </text>
+                
+            </g>
+                <g>
+                   <rect x="87" y="128.5"
+            width="209.4" height="30"
+            rx="2" ry="2"
+            style="fill:#C5E1A5; stroke:#444; stroke-width:1" />
+                   <title>call GitFetch(&quot;origin&quot;)</title>
+            <text x="102" y="148.5"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="102" y="148.5">call GitFetch(&quot;origin&quot;)</tspan>
+            </text>
+                   
+                   
+                </g>
+                <g>
+                   <rect x="87" y="177"
+            width="217.2" height="30"
+            rx="2" ry="2"
+            style="fill:#C5E1A5; stroke:#444; stroke-width:1" />
+                   <title>call GitCheckout(&quot;main&quot;)</title>
+            <text x="102" y="197"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="102" y="197">call GitCheckout(&quot;main&quot;)</tspan>
+            </text>
+                   
+                   
+                </g>
+                <g>
+                   <rect x="87" y="225.5"
+            width="264" height="30"
+            rx="2" ry="2"
+            style="fill:#C5E1A5; stroke:#444; stroke-width:1" />
+                   <title>call GitPull(&quot;origin&quot;, &quot;main&quot;)</title>
+            <text x="102" y="245.5"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="102" y="245.5">call GitPull(&quot;origin&quot;, &quot;main&quot;)</tspan>
+            </text>
+                   
+                   
+                </g>
+                <g>
+                   <rect x="87" y="274"
+            width="318.59999999999997" height="30"
+            rx="3" ry="3"
+            style="fill:#90caf9; stroke:#444; stroke-width:1" />
+                   <title>branchName ← &quot;feature/&quot; + featureName</title>
+            <text x="102" y="294"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="102" y="294">branchName ← &quot;feature/&quot; + featureName</tspan>
+            </text>
+                   
+                   
+                </g>
+                <g>
+                   <rect x="87" y="322.5"
+            width="248.4" height="30"
+            rx="2" ry="2"
+            style="fill:#C5E1A5; stroke:#444; stroke-width:1" />
+                   <title>call GitCheckout(branchName)</title>
+            <text x="102" y="342.5"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="102" y="342.5">call GitCheckout(branchName)</tspan>
+            </text>
+                   
+                   
+                </g>
+                <g>
+                   <rect x="87" y="371"
+            width="209.4" height="30"
+            rx="3" ry="3"
+            style="fill:#90caf9; stroke:#444; stroke-width:1" />
+                   <title>featureComplete ← false</title>
+            <text x="102" y="391"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="102" y="391">featureComplete ← false</tspan>
+            </text>
+                   
+                   
+                </g><g>
+
+            <rect x="117" y="454.5"
+            width="255" height="30"
+            rx="3" ry="3"
+            style="fill:#b39ddb; stroke:#444; stroke-width:1" />
+            <polygon points="87,469.5 117,439.5 147,469.5 117,499.5"
+            style="fill:#b39ddb; stroke:#444; stroke-width:1" />
+                
+            <title>while NOT featureComplete</title>
+            <text x="162" y="474.5"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="162" y="474.5">while NOT featureComplete</tspan>
+            </text>
+            
+            <text x="105.3" y="474.5"
+        font-family="monospace" font-size="13" fill="#222">for</text>
+        </g>
+                <g>
+                   <rect x="137" y="509.5"
+            width="147" height="30"
+            rx="2" ry="2"
+            style="fill:#C5E1A5; stroke:#444; stroke-width:1" />
+                   <title>call EditCode()</title>
+            <text x="152" y="529.5"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="152" y="529.5">call EditCode()</tspan>
+            </text>
+                   
+                   
+                </g>
+                <g>
+                   <rect x="137" y="558"
+            width="147" height="30"
+            rx="2" ry="2"
+            style="fill:#C5E1A5; stroke:#444; stroke-width:1" />
+                   <title>call RunTests()</title>
+            <text x="152" y="578"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="152" y="578">call RunTests()</tspan>
+            </text>
+                   
+                   
+                </g><g>
+            <rect x="167" y="621.5"
+            width="130.2" height="30"
+            rx="3" ry="3"
+            style="fill:#ce93d8; stroke:#444; stroke-width:1" />                
+            <polygon points="137,636.5 167,606.5 197,636.5 167,666.5"
+            style="fill:#ce93d8; stroke:#444; stroke-width:1" />
+            <title>testsPass</title>
+            <text x="212" y="641.5"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="212" y="641.5">testsPass</tspan>
+            </text>
+            
+            <text x="159.2" y="641.5"
+        font-family="monospace" font-size="13" fill="#222">if</text> <text x="174.8" y="668.45"
+        font-family="monospace" font-size="13" fill="#222">+</text> 
+        </g>
+                <g>
+                   <rect x="187" y="676.5"
+            width="154.8" height="30"
+            rx="2" ry="2"
+            style="fill:#C5E1A5; stroke:#444; stroke-width:1" />
+                   <title>call GitAdd(&quot;.&quot;)</title>
+            <text x="202" y="696.5"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="202" y="696.5">call GitAdd(&quot;.&quot;)</tspan>
+            </text>
+                   
+                   
+                </g>
+                <g>
+                   <rect x="187" y="725"
+            width="342" height="30"
+            rx="2" ry="2"
+            style="fill:#C5E1A5; stroke:#444; stroke-width:1" />
+                   <title>call GitCommit(&quot;Work on &quot; + featureName)</title>
+            <text x="202" y="745"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="202" y="745">call GitCommit(&quot;Work on &quot; + featureName)</tspan>
+            </text>
+                   
+                   
+                </g><g>
+            <rect x="217" y="788.5"
+            width="247.2" height="30"
+            rx="3" ry="3"
+            style="fill:#ce93d8; stroke:#444; stroke-width:1" />                
+            <polygon points="187,803.5 217,773.5 247,803.5 217,833.5"
+            style="fill:#ce93d8; stroke:#444; stroke-width:1" />
+            <title>call IsFeatureComplete()</title>
+            <text x="262" y="808.5"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="262" y="808.5">call IsFeatureComplete()</tspan>
+            </text>
+            
+            <text x="209.2" y="808.5"
+        font-family="monospace" font-size="13" fill="#222">if</text> <text x="224.8" y="835.45"
+        font-family="monospace" font-size="13" fill="#222">+</text> 
+        </g>
+                <g>
+                   <rect x="237" y="843.5"
+            width="201.6" height="30"
+            rx="3" ry="3"
+            style="fill:#90caf9; stroke:#444; stroke-width:1" />
+                   <title>featureComplete ← true</title>
+            <text x="252" y="863.5"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="252" y="863.5">featureComplete ← true</tspan>
+            </text>
+                   
+                   
+                </g>
+                <g>
+                   <rect x="87" y="893.5"
+            width="295.2" height="30"
+            rx="2" ry="2"
+            style="fill:#C5E1A5; stroke:#444; stroke-width:1" />
+                   <title>call GitPush(&quot;origin&quot;, branchName)</title>
+            <text x="102" y="913.5"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="102" y="913.5">call GitPush(&quot;origin&quot;, branchName)</tspan>
+            </text>
+                   
+                   
+                </g>
+                <g>
+                   <rect x="87" y="942"
+            width="420" height="30"
+            rx="3" ry="3"
+            style="fill:#90caf9; stroke:#444; stroke-width:1" />
+                   <title>prUrl ← call CreatePullRequest(branchName, &quot;main&quot;)</title>
+            <text x="102" y="962"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="102" y="962">prUrl ← call CreatePullRequest(branchName, &quot;main&quot;)</tspan>
+            </text>
+                   
+                   
+                </g>
+                <g>
+                   <rect x="87" y="990.5"
+            width="334.2" height="30"
+            rx="3" ry="3"
+            style="fill:#90caf9; stroke:#444; stroke-width:1" />
+                   <title>output &quot;Pull request created: &quot; + prUrl</title>
+            <text x="102" y="1010.5"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="102" y="1010.5">output &quot;Pull request created: &quot; + prUrl</tspan>
+            </text>
+                   
+                   
+                </g>
+                <g>
+                   <rect x="87" y="1039"
+            width="154.8" height="30"
+            rx="3" ry="3"
+            style="fill:#90caf9; stroke:#444; stroke-width:1" />
+                   <title>approved ← false</title>
+            <text x="102" y="1059"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="102" y="1059">approved ← false</tspan>
+            </text>
+                   
+                   
+                </g><g>
+
+            <rect x="117" y="1122.5"
+            width="200.4" height="30"
+            rx="3" ry="3"
+            style="fill:#b39ddb; stroke:#444; stroke-width:1" />
+            <polygon points="87,1137.5 117,1107.5 147,1137.5 117,1167.5"
+            style="fill:#b39ddb; stroke:#444; stroke-width:1" />
+                
+            <title>while NOT approved</title>
+            <text x="162" y="1142.5"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="162" y="1142.5">while NOT approved</tspan>
+            </text>
+            
+            <text x="105.3" y="1142.5"
+        font-family="monospace" font-size="13" fill="#222">for</text>
+        </g>
+                <g>
+                   <rect x="137" y="1177.5"
+            width="373.2" height="30"
+            rx="3" ry="3"
+            style="fill:#90caf9; stroke:#444; stroke-width:1" />
+                   <title>reviewStatus ← call CheckReviewStatus(prUrl)</title>
+            <text x="152" y="1197.5"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="152" y="1197.5">reviewStatus ← call CheckReviewStatus(prUrl)</tspan>
+            </text>
+                   
+                   
+                </g><g>
+            <rect x="167" y="1241"
+            width="223.79999999999998" height="30"
+            rx="3" ry="3"
+            style="fill:#ce93d8; stroke:#444; stroke-width:1" />                
+            <polygon points="137,1256 167,1226 197,1256 167,1286"
+            style="fill:#ce93d8; stroke:#444; stroke-width:1" />
+            <title>reviewStatus.approved</title>
+            <text x="212" y="1261"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="212" y="1261">reviewStatus.approved</tspan>
+            </text>
+            
+            <text x="159.2" y="1261"
+        font-family="monospace" font-size="13" fill="#222">if</text> <text x="174.8" y="1287.95"
+        font-family="monospace" font-size="13" fill="#222">+</text> 
+        </g>
+                <g>
+                   <rect x="187" y="1296"
+            width="147" height="30"
+            rx="3" ry="3"
+            style="fill:#90caf9; stroke:#444; stroke-width:1" />
+                   <title>approved ← true</title>
+            <text x="202" y="1316"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="202" y="1316">approved ← true</tspan>
+            </text>
+                   
+                   
+                </g>
+                <g>
+                   <rect x="87" y="1346"
+            width="248.4" height="30"
+            rx="2" ry="2"
+            style="fill:#C5E1A5; stroke:#444; stroke-width:1" />
+                   <title>call MergePullRequest(prUrl)</title>
+            <text x="102" y="1366"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="102" y="1366">call MergePullRequest(prUrl)</tspan>
+            </text>
+                   
+                   
+                </g>
+                <g>
+                   <rect x="87" y="1394.5"
+            width="217.2" height="30"
+            rx="2" ry="2"
+            style="fill:#C5E1A5; stroke:#444; stroke-width:1" />
+                   <title>call GitCheckout(&quot;main&quot;)</title>
+            <text x="102" y="1414.5"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="102" y="1414.5">call GitCheckout(&quot;main&quot;)</tspan>
+            </text>
+                   
+                   
+                </g>
+                <g>
+                   <rect x="87" y="1443"
+            width="264" height="30"
+            rx="2" ry="2"
+            style="fill:#C5E1A5; stroke:#444; stroke-width:1" />
+                   <title>call GitPull(&quot;origin&quot;, &quot;main&quot;)</title>
+            <text x="102" y="1463"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="102" y="1463">call GitPull(&quot;origin&quot;, &quot;main&quot;)</tspan>
+            </text>
+                   
+                   
+                </g>
+                <g>
+                   <rect x="87" y="1491.5"
+            width="279.6" height="30"
+            rx="2" ry="2"
+            style="fill:#C5E1A5; stroke:#444; stroke-width:1" />
+                   <title>call GitBranch(&quot;-d&quot;, branchName)</title>
+            <text x="102" y="1511.5"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="102" y="1511.5">call GitBranch(&quot;-d&quot;, branchName)</tspan>
+            </text>
+                   
+                   
+                </g>
+                <g>
+                   <rect x="87" y="1540"
+            width="318.59999999999997" height="30"
+            rx="3" ry="3"
+            style="fill:#90caf9; stroke:#444; stroke-width:1" />
+                   <title>output &quot;Feature merged successfully!&quot;</title>
+            <text x="102" y="1560"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="102" y="1560">output &quot;Feature merged successfully!&quot;</tspan>
+            </text>
+                   
+                   
+                </g>
+            <g>
+                <rect x="87" y="1588.5"
+            width="115.80000000000001" height="30"
+            rx="3" ry="3"
+            style="fill:#90caf9; stroke:#444; stroke-width:1" />
+                
+                <line x1="202.8" y1="1598.5" x2="207.8" y2="1598.5"
+                style="fill:#a5d6a7; stroke:#444; stroke-width:1" />
+                
+                <line x1="202.8" y1="1608.5" x2="207.8" y2="1608.5"
+                style="fill:#a5d6a7; stroke:#444; stroke-width:1" />
+
+                <path d="M207.8, 1592.5 L223.8, 1603.5 L207.8, 1614.5 Z" 
+        fill="#a5d6a7" stroke="#444" stroke-width="1" />
+                             
+                <title>return true</title>
+            <text x="102" y="1608.5"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="102" y="1608.5">return true</tspan>
+            </text>
+                
+            </g>
+            <g>
+               <rect x="25" y="13.75"
+            width="84" height="24"
+            style="fill:#fff59d; stroke:#444; stroke-width:1" />
+               <circle cx="25" cy="25" r="15"
+        style="fill:#fff59d; stroke:#444; stroke-width:1" />
+               <title>start</title>
+            <text x="55" y="30"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="55" y="30">start</tspan>
+            </text>
+            </g>
+            <g>
+               <path d="M25, 40 L25 91 Q25 95
+                29 95
+                L42 95 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M42, 92 L50, 95 L42, 98 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M68.5, 110 L68.5 139.5 Q68.5 143.5
+                72.5 143.5
+                L79 143.5 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M79, 140.5 L87, 143.5 L79, 146.5 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M68.5, 110 L68.5 188 Q68.5 192
+                72.5 192
+                L79 192 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M79, 189 L87, 192 L79, 195 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M68.5, 110 L68.5 236.5 Q68.5 240.5
+                72.5 240.5
+                L79 240.5 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M79, 237.5 L87, 240.5 L79, 243.5 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M68.5, 110 L68.5 285 Q68.5 289
+                72.5 289
+                L79 289 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M79, 286 L87, 289 L79, 292 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M68.5, 110 L68.5 333.5 Q68.5 337.5
+                72.5 337.5
+                L79 337.5 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M79, 334.5 L87, 337.5 L79, 340.5 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M68.5, 110 L68.5 382 Q68.5 386
+                72.5 386
+                L79 386 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M79, 383 L87, 386 L79, 389 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M68.5, 110 L68.5 465.5 Q68.5 469.5
+                72.5 469.5
+                L79 469.5 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M79, 466.5 L87, 469.5 L79, 472.5 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M117, 499.5 L117 520.5 Q117 524.5
+                121 524.5
+                L129 524.5 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M129, 521.5 L137, 524.5 L129, 527.5 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M117, 499.5 L117 569 Q117 573
+                121 573
+                L129 573 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M129, 570 L137, 573 L129, 576 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M117, 499.5 L117 632.5 Q117 636.5
+                121 636.5
+                L129 636.5 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M129, 633.5 L137, 636.5 L129, 639.5 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M167, 666.5 L167 687.5 Q167 691.5
+                171 691.5
+                L179 691.5 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M179, 688.5 L187, 691.5 L179, 694.5 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M167, 666.5 L167 736 Q167 740
+                171 740
+                L179 740 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M179, 737 L187, 740 L179, 743 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M167, 666.5 L167 799.5 Q167 803.5
+                171 803.5
+                L179 803.5 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M179, 800.5 L187, 803.5 L179, 806.5 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M217, 833.5 L217 854.5 Q217 858.5
+                221 858.5
+                L229 858.5 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M229, 855.5 L237, 858.5 L229, 861.5 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M438.6, 858.5 L545 858.5  Q549 858.5
+                549 854.5
+                L549 427.5 Q549 419.5
+                545 419.5
+                L125 419.5  Q117 419.5
+                117 423.5
+                L117 431.5"
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M114, 431.5 L117, 439.5 L120, 431.5 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M68.5, 110 L68.5 904.5 Q68.5 908.5
+                72.5 908.5
+                L79 908.5 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M79, 905.5 L87, 908.5 L79, 911.5 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M68.5, 110 L68.5 953 Q68.5 957
+                72.5 957
+                L79 957 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M79, 954 L87, 957 L79, 960 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M68.5, 110 L68.5 1001.5 Q68.5 1005.5
+                72.5 1005.5
+                L79 1005.5 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M79, 1002.5 L87, 1005.5 L79, 1008.5 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M68.5, 110 L68.5 1050 Q68.5 1054
+                72.5 1054
+                L79 1054 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M79, 1051 L87, 1054 L79, 1057 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M68.5, 110 L68.5 1133.5 Q68.5 1137.5
+                72.5 1137.5
+                L79 1137.5 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M79, 1134.5 L87, 1137.5 L79, 1140.5 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M117, 1167.5 L117 1188.5 Q117 1192.5
+                121 1192.5
+                L129 1192.5 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M129, 1189.5 L137, 1192.5 L129, 1195.5 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M117, 1167.5 L117 1252 Q117 1256
+                121 1256
+                L129 1256 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M129, 1253 L137, 1256 L129, 1259 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M167, 1286 L167 1307 Q167 1311
+                171 1311
+                L179 1311 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M179, 1308 L187, 1311 L179, 1314 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M334, 1311 L526.2 1311  Q530.2 1311
+                530.2 1307
+                L530.2 1095.5 Q530.2 1087.5
+                526.2 1087.5
+                L125 1087.5  Q117 1087.5
+                117 1091.5
+                L117 1099.5"
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M114, 1099.5 L117, 1107.5 L120, 1099.5 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M68.5, 110 L68.5 1357 Q68.5 1361
+                72.5 1361
+                L79 1361 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M79, 1358 L87, 1361 L79, 1364 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M68.5, 110 L68.5 1405.5 Q68.5 1409.5
+                72.5 1409.5
+                L79 1409.5 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M79, 1406.5 L87, 1409.5 L79, 1412.5 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M68.5, 110 L68.5 1454 Q68.5 1458
+                72.5 1458
+                L79 1458 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M79, 1455 L87, 1458 L79, 1461 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M68.5, 110 L68.5 1502.5 Q68.5 1506.5
+                72.5 1506.5
+                L79 1506.5 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M79, 1503.5 L87, 1506.5 L79, 1509.5 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M68.5, 110 L68.5 1551 Q68.5 1555
+                72.5 1555
+                L79 1555 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M79, 1552 L87, 1555 L79, 1558 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M68.5, 110 L68.5 1599.5 Q68.5 1603.5
+                72.5 1603.5
+                L79 1603.5 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M79, 1600.5 L87, 1603.5 L79, 1606.5 Z" 
+        fill="#333" />
+            </g>
+            </svg>

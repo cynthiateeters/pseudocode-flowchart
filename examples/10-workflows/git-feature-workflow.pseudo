@@ -1,0 +1,68 @@
+// Git Feature Branch Workflow
+// Standard process for contributing code via pull request
+
+ALGORITHM GitFeatureWorkflow(featureName)
+BEGIN
+    // Setup
+    CALL GitFetch("origin")
+    CALL GitCheckout("main")
+    CALL GitPull("origin", "main")
+
+    // Create feature branch
+    SET branchName TO "feature/" + featureName
+    CALL GitCheckout(branchName)
+
+    // Development loop
+    SET featureComplete TO false
+
+    WHILE NOT featureComplete DO
+        // Make changes
+        CALL EditCode()
+        CALL RunTests()
+
+        IF testsPass THEN
+            CALL GitAdd(".")
+            CALL GitCommit("Work on " + featureName)
+
+            IF CALL IsFeatureComplete() THEN
+                SET featureComplete TO true
+            END IF
+        ELSE
+            DISPLAY "Fix failing tests before committing"
+        END IF
+    END WHILE
+
+    // Push and create PR
+    CALL GitPush("origin", branchName)
+    SET prUrl TO CALL CreatePullRequest(branchName, "main")
+    DISPLAY "Pull request created: " + prUrl
+
+    // Wait for review
+    SET approved TO false
+
+    WHILE NOT approved DO
+        SET reviewStatus TO CALL CheckReviewStatus(prUrl)
+
+        IF reviewStatus.approved THEN
+            SET approved TO true
+        ELSEIF reviewStatus.changesRequested THEN
+            DISPLAY "Address review feedback"
+            CALL EditCode()
+            CALL GitAdd(".")
+            CALL GitCommit("Address review feedback")
+            CALL GitPush("origin", branchName)
+        ELSE
+            DISPLAY "Waiting for review..."
+            CALL Wait(300)
+        END IF
+    END WHILE
+
+    // Merge
+    CALL MergePullRequest(prUrl)
+    CALL GitCheckout("main")
+    CALL GitPull("origin", "main")
+    CALL GitBranch("-d", branchName)
+
+    DISPLAY "Feature merged successfully!"
+    RETURN true
+END

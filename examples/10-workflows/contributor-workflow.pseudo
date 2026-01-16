@@ -1,0 +1,57 @@
+// Magic Quotes Contributor Workflow
+// Demonstrates workflow-style pseudocode with property access and FOR EACH
+
+ALGORITHM ContributorWorkflow()
+BEGIN
+    // Phase 1: Repository Setup
+    SET myFork TO CALL ForkRepository("cynthiateeters/magic-quotes")
+    CALL CloneLocally(myFork)
+    CALL RunCommand("npm install")
+
+    // Phase 2: Create Branch
+    SET branchName TO "add-my-quotes"
+    CALL CreateBranch(branchName)
+
+    // Phase 3: Create Quote File
+    SET filename TO "quote-myname.json"
+    SET quoteFile.author TO "My Name"
+    SET quoteFile.about TO "My collection of quotes"
+    SET entryCount TO 0
+
+    // Phase 4: Add Entries
+    FOR EACH quote IN myQuotes DO
+        SET entry.id TO quote.id
+        SET entry.category TO quote.category
+        SET entry.text TO quote.text
+        SET entry.source TO quote.source
+        CALL AppendTo(quoteFile.entries, entry)
+        SET entryCount TO entryCount + 1
+    END FOR
+
+    CALL SaveFile(filename, quoteFile)
+
+    // Phase 5: Validation Loop
+    SET validationPassed TO false
+
+    WHILE NOT validationPassed DO
+        CALL RunCommand("npm run dev")
+
+        IF errors.length > 0 THEN
+            DISPLAY "Fix validation errors:"
+            FOR EACH error IN errors DO
+                DISPLAY error.message
+            END FOR
+            CALL EditFile(filename)
+        ELSE
+            SET validationPassed TO true
+        END IF
+    END WHILE
+
+    // Phase 6: Submit Contribution
+    CALL CommitChanges("Add my quote collection")
+    CALL PushToFork(branchName)
+    CALL OpenPullRequest()
+
+    DISPLAY "Contribution submitted!"
+    RETURN "Workflow complete"
+END

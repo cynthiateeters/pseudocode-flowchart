@@ -1,0 +1,109 @@
+// Student Assignment Submission Workflow
+// Process for submitting and validating student work
+
+ALGORITHM SubmitAssignment(studentId, assignmentId, files)
+BEGIN
+    SET submission.studentId TO studentId
+    SET submission.assignmentId TO assignmentId
+    SET submission.submittedAt TO CALL GetCurrentTime()
+    SET submission.files TO files
+
+    SET assignment TO CALL GetAssignment(assignmentId)
+    SET student TO CALL GetStudent(studentId)
+    SET errors TO CALL CreateEmptyList()
+
+    DISPLAY "Processing submission from " + student.name
+
+    // Check deadline
+    IF submission.submittedAt > assignment.dueDate THEN
+        SET submission.late TO true
+        SET daysLate TO CALL CalculateDaysLate(submission.submittedAt, assignment.dueDate)
+        DISPLAY "Submission is " + daysLate + " days late"
+
+        IF daysLate > assignment.maxLateDays THEN
+            CALL AddError(errors, "Submission rejected: past late deadline")
+        END IF
+    ELSE
+        SET submission.late TO false
+    END IF
+
+    // Validate required files
+    FOR EACH required IN assignment.requiredFiles DO
+        SET found TO false
+
+        FOR EACH file IN submission.files DO
+            IF file.name = required.name THEN
+                SET found TO true
+
+                // Check file type
+                IF file.type <> required.type THEN
+                    CALL AddError(errors, "Wrong file type for " + required.name)
+                END IF
+
+                // Check file size
+                IF file.size > required.maxSize THEN
+                    CALL AddError(errors, file.name + " exceeds size limit")
+                END IF
+            END IF
+        END FOR
+
+        IF NOT found THEN
+            CALL AddError(errors, "Missing required file: " + required.name)
+        END IF
+    END FOR
+
+    // Run automated checks if configured
+    IF assignment.hasAutograder THEN
+        DISPLAY "Running automated tests..."
+
+        FOR EACH file IN submission.files DO
+            IF CALL IsCodeFile(file.name) THEN
+                // Syntax check
+                SET syntaxResult TO CALL CheckSyntax(file)
+                IF NOT syntaxResult.valid THEN
+                    CALL AddError(errors, "Syntax error in " + file.name + ": " + syntaxResult.error)
+                END IF
+
+                // Run tests
+                SET testResults TO CALL RunAutograder(file, assignment.testCases)
+                SET submission.testsPassed TO testResults.passed
+                SET submission.testsFailed TO testResults.failed
+            END IF
+        END FOR
+    END IF
+
+    // Check for plagiarism
+    IF assignment.checkPlagiarism THEN
+        DISPLAY "Running plagiarism check..."
+        SET plagiarismResult TO CALL CheckPlagiarism(submission.files, assignment.id)
+
+        IF plagiarismResult.score > 0.8 THEN
+            SET submission.flaggedForReview TO true
+            CALL NotifyInstructor(assignment.instructorId, "High similarity detected: " + student.name)
+        END IF
+
+        SET submission.similarityScore TO plagiarismResult.score
+    END IF
+
+    // Final validation
+    IF errors.count > 0 THEN
+        SET submission.status TO "rejected"
+        DISPLAY "Submission rejected:"
+        FOR EACH error IN errors DO
+            DISPLAY "  - " + error
+        END FOR
+        CALL NotifyStudent(studentId, "Submission rejected", errors)
+        RETURN false
+    END IF
+
+    // Save successful submission
+    SET submission.status TO "submitted"
+    SET submission.id TO CALL GenerateId()
+    CALL SaveSubmission(submission)
+
+    // Confirm to student
+    CALL SendConfirmation(student.email, submission)
+    DISPLAY "Submission accepted!"
+
+    RETURN true
+END

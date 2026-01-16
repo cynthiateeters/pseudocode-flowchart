@@ -1,0 +1,71 @@
+// Code Review Checklist Workflow
+// Systematic process for reviewing a pull request
+
+ALGORITHM ReviewPullRequest(prNumber)
+BEGIN
+    SET pr TO CALL FetchPullRequest(prNumber)
+    SET issues TO CALL CreateEmptyList()
+
+    DISPLAY "Reviewing PR #" + prNumber + ": " + pr.title
+
+    // Check PR metadata
+    IF pr.description.length < 50 THEN
+        CALL AddIssue(issues, "PR description too short")
+    END IF
+
+    IF pr.linkedIssue = null THEN
+        CALL AddIssue(issues, "No linked issue")
+    END IF
+
+    // Review each changed file
+    FOR EACH file IN pr.changedFiles DO
+        DISPLAY "Reviewing: " + file.path
+
+        // Check for test coverage
+        IF CALL IsSourceFile(file.path) THEN
+            IF NOT CALL HasMatchingTest(file.path) THEN
+                CALL AddIssue(issues, "Missing tests for " + file.path)
+            END IF
+        END IF
+
+        // Check for security issues
+        FOR EACH line IN file.addedLines DO
+            IF CALL ContainsHardcodedSecret(line.content) THEN
+                CALL AddIssue(issues, "Possible hardcoded secret at " + file.path + ":" + line.number)
+            END IF
+
+            IF CALL HasSQLInjectionRisk(line.content) THEN
+                CALL AddIssue(issues, "SQL injection risk at " + file.path + ":" + line.number)
+            END IF
+        END FOR
+
+        // Check code style
+        SET styleErrors TO CALL RunLinter(file.path)
+        FOR EACH error IN styleErrors DO
+            CALL AddIssue(issues, "Style: " + error.message + " at " + file.path + ":" + error.line)
+        END FOR
+    END FOR
+
+    // Check CI status
+    SET ciStatus TO CALL GetCIStatus(prNumber)
+
+    IF NOT ciStatus.passed THEN
+        FOR EACH job IN ciStatus.failedJobs DO
+            CALL AddIssue(issues, "CI failed: " + job.name)
+        END FOR
+    END IF
+
+    // Make decision
+    IF CALL IsEmpty(issues) THEN
+        CALL ApprovePR(prNumber, "LGTM! Code looks good.")
+        DISPLAY "PR approved"
+        RETURN "approved"
+    ELSE
+        DISPLAY "Found " + issues.count + " issues:"
+        FOR EACH issue IN issues DO
+            DISPLAY "  - " + issue
+        END FOR
+        CALL RequestChanges(prNumber, issues)
+        RETURN "changes_requested"
+    END IF
+END

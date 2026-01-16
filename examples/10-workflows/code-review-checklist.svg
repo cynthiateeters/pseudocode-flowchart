@@ -1,0 +1,727 @@
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+                <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" 
+                width="706" height="1840" shape-rendering="optimizeSpeed">
+                
+            <g>
+                <rect x="50" y="80"
+            width="260.6" height="30"
+            style="fill:#a5d6a7; stroke:#444; stroke-width:1" />
+                    
+                <line x1="60" y1="80" x2="60" y2="110"
+                style="fill:#a5d6a7; stroke:#444; stroke-width:1" />
+                <line x1="300.6" y1="80" x2="300.6" y2="110"
+                style="fill:#a5d6a7; stroke:#444; stroke-width:1" />
+             
+                <title>ReviewPullRequest(prNumber)</title>
+            <text x="75" y="100"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="75" y="100">ReviewPullRequest(prNumber)</tspan>
+            </text>
+                
+            </g>
+                <g>
+                   <rect x="87" y="128.5"
+            width="310.8" height="30"
+            rx="3" ry="3"
+            style="fill:#90caf9; stroke:#444; stroke-width:1" />
+                   <title>pr ← call FetchPullRequest(prNumber)</title>
+            <text x="102" y="148.5"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="102" y="148.5">pr ← call FetchPullRequest(prNumber)</tspan>
+            </text>
+                   
+                   
+                </g>
+                <g>
+                   <rect x="87" y="177"
+            width="271.79999999999995" height="30"
+            rx="3" ry="3"
+            style="fill:#90caf9; stroke:#444; stroke-width:1" />
+                   <title>issues ← call CreateEmptyList()</title>
+            <text x="102" y="197"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="102" y="197">issues ← call CreateEmptyList()</tspan>
+            </text>
+                   
+                   
+                </g>
+                <g>
+                   <rect x="87" y="225.5"
+            width="443.4" height="30"
+            rx="3" ry="3"
+            style="fill:#90caf9; stroke:#444; stroke-width:1" />
+                   <title>output &quot;Reviewing PR #&quot; + prNumber + &quot;: &quot; + pr.title</title>
+            <text x="102" y="245.5"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="102" y="245.5">output &quot;Reviewing PR #&quot; + prNumber + &quot;: &quot; + pr.tit...</tspan>
+            </text>
+                   
+                   
+                </g><g>
+            <rect x="117" y="289"
+            width="262.79999999999995" height="30"
+            rx="3" ry="3"
+            style="fill:#ce93d8; stroke:#444; stroke-width:1" />                
+            <polygon points="87,304 117,274 147,304 117,334"
+            style="fill:#ce93d8; stroke:#444; stroke-width:1" />
+            <title>pr.description.length &lt; 50</title>
+            <text x="162" y="309"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="162" y="309">pr.description.length &lt; 50</tspan>
+            </text>
+            
+            <text x="109.2" y="309"
+        font-family="monospace" font-size="13" fill="#222">if</text> <text x="124.8" y="335.95"
+        font-family="monospace" font-size="13" fill="#222">+</text> 
+        </g>
+                <g>
+                   <rect x="137" y="344"
+            width="412.2" height="30"
+            rx="2" ry="2"
+            style="fill:#C5E1A5; stroke:#444; stroke-width:1" />
+                   <title>call AddIssue(issues, &quot;PR description too short&quot;)</title>
+            <text x="152" y="364"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="152" y="364">call AddIssue(issues, &quot;PR description too short&quot;)</tspan>
+            </text>
+                   
+                   
+                </g><g>
+            <rect x="117" y="409"
+            width="223.79999999999998" height="30"
+            rx="3" ry="3"
+            style="fill:#ce93d8; stroke:#444; stroke-width:1" />                
+            <polygon points="87,424 117,394 147,424 117,454"
+            style="fill:#ce93d8; stroke:#444; stroke-width:1" />
+            <title>pr.linkedIssue = null</title>
+            <text x="162" y="429"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="162" y="429">pr.linkedIssue = null</tspan>
+            </text>
+            
+            <text x="109.2" y="429"
+        font-family="monospace" font-size="13" fill="#222">if</text> <text x="124.8" y="455.95"
+        font-family="monospace" font-size="13" fill="#222">+</text> 
+        </g>
+                <g>
+                   <rect x="137" y="464"
+            width="342" height="30"
+            rx="2" ry="2"
+            style="fill:#C5E1A5; stroke:#444; stroke-width:1" />
+                   <title>call AddIssue(issues, &quot;No linked issue&quot;)</title>
+            <text x="152" y="484"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="152" y="484">call AddIssue(issues, &quot;No linked issue&quot;)</tspan>
+            </text>
+                   
+                   
+                </g><g>
+
+            <rect x="117" y="549"
+            width="309.6" height="30"
+            rx="3" ry="3"
+            style="fill:#b39ddb; stroke:#444; stroke-width:1" />
+            <polygon points="87,564 117,534 147,564 117,594"
+            style="fill:#b39ddb; stroke:#444; stroke-width:1" />
+                
+            <title>for each file in pr.changedFiles</title>
+            <text x="162" y="569"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="162" y="569">for each file in pr.changedFiles</tspan>
+            </text>
+            
+            <text x="105.3" y="569"
+        font-family="monospace" font-size="13" fill="#222">for</text>
+        </g>
+                <g>
+                   <rect x="137" y="604"
+            width="279.6" height="30"
+            rx="3" ry="3"
+            style="fill:#90caf9; stroke:#444; stroke-width:1" />
+                   <title>output &quot;Reviewing: &quot; + file.path</title>
+            <text x="152" y="624"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="152" y="624">output &quot;Reviewing: &quot; + file.path</tspan>
+            </text>
+                   
+                   
+                </g><g>
+            <rect x="167" y="667.5"
+            width="278.4" height="30"
+            rx="3" ry="3"
+            style="fill:#ce93d8; stroke:#444; stroke-width:1" />                
+            <polygon points="137,682.5 167,652.5 197,682.5 167,712.5"
+            style="fill:#ce93d8; stroke:#444; stroke-width:1" />
+            <title>call IsSourceFile(file.path)</title>
+            <text x="212" y="687.5"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="212" y="687.5">call IsSourceFile(file.path)</tspan>
+            </text>
+            
+            <text x="159.2" y="687.5"
+        font-family="monospace" font-size="13" fill="#222">if</text> <text x="174.8" y="714.45"
+        font-family="monospace" font-size="13" fill="#222">+</text> 
+        </g><g>
+            <rect x="217" y="737.5"
+            width="333" height="30"
+            rx="3" ry="3"
+            style="fill:#ce93d8; stroke:#444; stroke-width:1" />                
+            <polygon points="187,752.5 217,722.5 247,752.5 217,782.5"
+            style="fill:#ce93d8; stroke:#444; stroke-width:1" />
+            <title>NOT call HasMatchingTest(file.path)</title>
+            <text x="262" y="757.5"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="262" y="757.5">NOT call HasMatchingTest(file.path)</tspan>
+            </text>
+            
+            <text x="209.2" y="757.5"
+        font-family="monospace" font-size="13" fill="#222">if</text> <text x="224.8" y="784.45"
+        font-family="monospace" font-size="13" fill="#222">+</text> 
+        </g>
+                <g>
+                   <rect x="237" y="792.5"
+            width="443.4" height="30"
+            rx="2" ry="2"
+            style="fill:#C5E1A5; stroke:#444; stroke-width:1" />
+                   <title>call AddIssue(issues, &quot;Missing tests for &quot; + file.path)</title>
+            <text x="252" y="812.5"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="252" y="812.5">call AddIssue(issues, &quot;Missing tests for &quot; + file....</tspan>
+            </text>
+                   
+                   
+                </g><g>
+
+            <rect x="167" y="877.5"
+            width="309.6" height="30"
+            rx="3" ry="3"
+            style="fill:#b39ddb; stroke:#444; stroke-width:1" />
+            <polygon points="137,892.5 167,862.5 197,892.5 167,922.5"
+            style="fill:#b39ddb; stroke:#444; stroke-width:1" />
+                
+            <title>for each line in file.addedLines</title>
+            <text x="212" y="897.5"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="212" y="897.5">for each line in file.addedLines</tspan>
+            </text>
+            
+            <text x="155.3" y="897.5"
+        font-family="monospace" font-size="13" fill="#222">for</text>
+        </g><g>
+            <rect x="217" y="947.5"
+            width="387.59999999999997" height="30"
+            rx="3" ry="3"
+            style="fill:#ce93d8; stroke:#444; stroke-width:1" />                
+            <polygon points="187,962.5 217,932.5 247,962.5 217,992.5"
+            style="fill:#ce93d8; stroke:#444; stroke-width:1" />
+            <title>call ContainsHardcodedSecret(line.content)</title>
+            <text x="262" y="967.5"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="262" y="967.5">call ContainsHardcodedSecret(line.content)</tspan>
+            </text>
+            
+            <text x="209.2" y="967.5"
+        font-family="monospace" font-size="13" fill="#222">if</text> <text x="224.8" y="994.45"
+        font-family="monospace" font-size="13" fill="#222">+</text> 
+        </g>
+                <g>
+                   <rect x="237" y="1002.5"
+            width="443.4" height="30"
+            rx="2" ry="2"
+            style="fill:#C5E1A5; stroke:#444; stroke-width:1" />
+                   <title>call AddIssue(issues, &quot;Possible hardcoded secret at &quot; + file.path + &quot;:&quot; + line.number)</title>
+            <text x="252" y="1022.5"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="252" y="1022.5">call AddIssue(issues, &quot;Possible hardcoded secret a...</tspan>
+            </text>
+                   
+                   
+                </g><g>
+            <rect x="217" y="1067.5"
+            width="356.4" height="30"
+            rx="3" ry="3"
+            style="fill:#ce93d8; stroke:#444; stroke-width:1" />                
+            <polygon points="187,1082.5 217,1052.5 247,1082.5 217,1112.5"
+            style="fill:#ce93d8; stroke:#444; stroke-width:1" />
+            <title>call HasSQLInjectionRisk(line.content)</title>
+            <text x="262" y="1087.5"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="262" y="1087.5">call HasSQLInjectionRisk(line.content)</tspan>
+            </text>
+            
+            <text x="209.2" y="1087.5"
+        font-family="monospace" font-size="13" fill="#222">if</text> <text x="224.8" y="1114.45"
+        font-family="monospace" font-size="13" fill="#222">+</text> 
+        </g>
+                <g>
+                   <rect x="237" y="1122.5"
+            width="443.4" height="30"
+            rx="2" ry="2"
+            style="fill:#C5E1A5; stroke:#444; stroke-width:1" />
+                   <title>call AddIssue(issues, &quot;SQL injection risk at &quot; + file.path + &quot;:&quot; + line.number)</title>
+            <text x="252" y="1142.5"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="252" y="1142.5">call AddIssue(issues, &quot;SQL injection risk at &quot; + f...</tspan>
+            </text>
+                   
+                   
+                </g>
+                <g>
+                   <rect x="137" y="1172.5"
+            width="334.2" height="30"
+            rx="3" ry="3"
+            style="fill:#90caf9; stroke:#444; stroke-width:1" />
+                   <title>styleErrors ← call RunLinter(file.path)</title>
+            <text x="152" y="1192.5"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="152" y="1192.5">styleErrors ← call RunLinter(file.path)</tspan>
+            </text>
+                   
+                   
+                </g><g>
+
+            <rect x="167" y="1256"
+            width="286.2" height="30"
+            rx="3" ry="3"
+            style="fill:#b39ddb; stroke:#444; stroke-width:1" />
+            <polygon points="137,1271 167,1241 197,1271 167,1301"
+            style="fill:#b39ddb; stroke:#444; stroke-width:1" />
+                
+            <title>for each error in styleErrors</title>
+            <text x="212" y="1276"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="212" y="1276">for each error in styleErrors</tspan>
+            </text>
+            
+            <text x="155.3" y="1276"
+        font-family="monospace" font-size="13" fill="#222">for</text>
+        </g>
+                <g>
+                   <rect x="187" y="1311"
+            width="443.4" height="30"
+            rx="2" ry="2"
+            style="fill:#C5E1A5; stroke:#444; stroke-width:1" />
+                   <title>call AddIssue(issues, &quot;Style: &quot; + error.message + &quot; at &quot; + file.path + &quot;:&quot; + error.line)</title>
+            <text x="202" y="1331"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="202" y="1331">call AddIssue(issues, &quot;Style: &quot; + error.message + ...</tspan>
+            </text>
+                   
+                   
+                </g>
+                <g>
+                   <rect x="87" y="1359.5"
+            width="318.59999999999997" height="30"
+            rx="3" ry="3"
+            style="fill:#90caf9; stroke:#444; stroke-width:1" />
+                   <title>ciStatus ← call GetCIStatus(prNumber)</title>
+            <text x="102" y="1379.5"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="102" y="1379.5">ciStatus ← call GetCIStatus(prNumber)</tspan>
+            </text>
+                   
+                   
+                </g><g>
+            <rect x="117" y="1423"
+            width="208.2" height="30"
+            rx="3" ry="3"
+            style="fill:#ce93d8; stroke:#444; stroke-width:1" />                
+            <polygon points="87,1438 117,1408 147,1438 117,1468"
+            style="fill:#ce93d8; stroke:#444; stroke-width:1" />
+            <title>NOT ciStatus.passed</title>
+            <text x="162" y="1443"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="162" y="1443">NOT ciStatus.passed</tspan>
+            </text>
+            
+            <text x="109.2" y="1443"
+        font-family="monospace" font-size="13" fill="#222">if</text> <text x="124.8" y="1469.95"
+        font-family="monospace" font-size="13" fill="#222">+</text> 
+        </g><g>
+
+            <rect x="167" y="1513"
+            width="333" height="30"
+            rx="3" ry="3"
+            style="fill:#b39ddb; stroke:#444; stroke-width:1" />
+            <polygon points="137,1528 167,1498 197,1528 167,1558"
+            style="fill:#b39ddb; stroke:#444; stroke-width:1" />
+                
+            <title>for each job in ciStatus.failedJobs</title>
+            <text x="212" y="1533"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="212" y="1533">for each job in ciStatus.failedJobs</tspan>
+            </text>
+            
+            <text x="155.3" y="1533"
+        font-family="monospace" font-size="13" fill="#222">for</text>
+        </g>
+                <g>
+                   <rect x="187" y="1568"
+            width="396.59999999999997" height="30"
+            rx="2" ry="2"
+            style="fill:#C5E1A5; stroke:#444; stroke-width:1" />
+                   <title>call AddIssue(issues, &quot;CI failed: &quot; + job.name)</title>
+            <text x="202" y="1588"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="202" y="1588">call AddIssue(issues, &quot;CI failed: &quot; + job.name)</tspan>
+            </text>
+                   
+                   
+                </g><g>
+            <rect x="117" y="1633"
+            width="216" height="30"
+            rx="3" ry="3"
+            style="fill:#ce93d8; stroke:#444; stroke-width:1" />                
+            <polygon points="87,1648 117,1618 147,1648 117,1678"
+            style="fill:#ce93d8; stroke:#444; stroke-width:1" />
+            <title>call IsEmpty(issues)</title>
+            <text x="162" y="1653"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="162" y="1653">call IsEmpty(issues)</tspan>
+            </text>
+            
+            <text x="109.2" y="1653"
+        font-family="monospace" font-size="13" fill="#222">if</text> <text x="124.8" y="1679.95"
+        font-family="monospace" font-size="13" fill="#222">+</text> 
+        </g>
+                <g>
+                   <rect x="137" y="1688"
+            width="420" height="30"
+            rx="2" ry="2"
+            style="fill:#C5E1A5; stroke:#444; stroke-width:1" />
+                   <title>call ApprovePR(prNumber, &quot;LGTM! Code looks good.&quot;)</title>
+            <text x="152" y="1708"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="152" y="1708">call ApprovePR(prNumber, &quot;LGTM! Code looks good.&quot;)</tspan>
+            </text>
+                   
+                   
+                </g>
+                <g>
+                   <rect x="137" y="1736.5"
+            width="186" height="30"
+            rx="3" ry="3"
+            style="fill:#90caf9; stroke:#444; stroke-width:1" />
+                   <title>output &quot;PR approved&quot;</title>
+            <text x="152" y="1756.5"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="152" y="1756.5">output &quot;PR approved&quot;</tspan>
+            </text>
+                   
+                   
+                </g>
+            <g>
+                <rect x="137" y="1785"
+            width="162.6" height="30"
+            rx="3" ry="3"
+            style="fill:#90caf9; stroke:#444; stroke-width:1" />
+                
+                <line x1="299.6" y1="1795" x2="304.6" y2="1795"
+                style="fill:#a5d6a7; stroke:#444; stroke-width:1" />
+                
+                <line x1="299.6" y1="1805" x2="304.6" y2="1805"
+                style="fill:#a5d6a7; stroke:#444; stroke-width:1" />
+
+                <path d="M304.6, 1789 L320.6, 1800 L304.6, 1811 Z" 
+        fill="#a5d6a7" stroke="#444" stroke-width="1" />
+                             
+                <title>return &quot;approved&quot;</title>
+            <text x="152" y="1805"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="152" y="1805">return &quot;approved&quot;</tspan>
+            </text>
+                
+            </g>
+            <g>
+               <rect x="25" y="13.75"
+            width="84" height="24"
+            style="fill:#fff59d; stroke:#444; stroke-width:1" />
+               <circle cx="25" cy="25" r="15"
+        style="fill:#fff59d; stroke:#444; stroke-width:1" />
+               <title>start</title>
+            <text x="55" y="30"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="55" y="30">start</tspan>
+            </text>
+            </g>
+            <g>
+               <path d="M25, 40 L25 91 Q25 95
+                29 95
+                L42 95 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M42, 92 L50, 95 L42, 98 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M68.5, 110 L68.5 139.5 Q68.5 143.5
+                72.5 143.5
+                L79 143.5 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M79, 140.5 L87, 143.5 L79, 146.5 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M68.5, 110 L68.5 188 Q68.5 192
+                72.5 192
+                L79 192 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M79, 189 L87, 192 L79, 195 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M68.5, 110 L68.5 236.5 Q68.5 240.5
+                72.5 240.5
+                L79 240.5 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M79, 237.5 L87, 240.5 L79, 243.5 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M68.5, 110 L68.5 300 Q68.5 304
+                72.5 304
+                L79 304 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M79, 301 L87, 304 L79, 307 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M117, 334 L117 355 Q117 359
+                121 359
+                L129 359 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M129, 356 L137, 359 L129, 362 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M68.5, 110 L68.5 420 Q68.5 424
+                72.5 424
+                L79 424 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M79, 421 L87, 424 L79, 427 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M117, 454 L117 475 Q117 479
+                121 479
+                L129 479 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M129, 476 L137, 479 L129, 482 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M68.5, 110 L68.5 560 Q68.5 564
+                72.5 564
+                L79 564 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M79, 561 L87, 564 L79, 567 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M117, 594 L117 615 Q117 619
+                121 619
+                L129 619 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M129, 616 L137, 619 L129, 622 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M117, 594 L117 678.5 Q117 682.5
+                121 682.5
+                L129 682.5 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M129, 679.5 L137, 682.5 L129, 685.5 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M167, 712.5 L167 748.5 Q167 752.5
+                171 752.5
+                L179 752.5 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M179, 749.5 L187, 752.5 L179, 755.5 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M217, 782.5 L217 803.5 Q217 807.5
+                221 807.5
+                L229 807.5 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M229, 804.5 L237, 807.5 L229, 810.5 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M117, 594 L117 888.5 Q117 892.5
+                121 892.5
+                L129 892.5 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M129, 889.5 L137, 892.5 L129, 895.5 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M167, 922.5 L167 958.5 Q167 962.5
+                171 962.5
+                L179 962.5 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M179, 959.5 L187, 962.5 L179, 965.5 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M217, 992.5 L217 1013.5 Q217 1017.5
+                221 1017.5
+                L229 1017.5 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M229, 1014.5 L237, 1017.5 L229, 1020.5 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M167, 922.5 L167 1078.5 Q167 1082.5
+                171 1082.5
+                L179 1082.5 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M179, 1079.5 L187, 1082.5 L179, 1085.5 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M217, 1112.5 L217 1133.5 Q217 1137.5
+                221 1137.5
+                L229 1137.5 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M229, 1134.5 L237, 1137.5 L229, 1140.5 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M680.4, 1137.5 L696.4 1137.5  Q700.4 1137.5
+                700.4 1133.5
+                L700.4 850.5 Q700.4 842.5
+                696.4 842.5
+                L175 842.5  Q167 842.5
+                167 846.5
+                L167 854.5"
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M164, 854.5 L167, 862.5 L170, 854.5 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M117, 594 L117 1183.5 Q117 1187.5
+                121 1187.5
+                L129 1187.5 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M129, 1184.5 L137, 1187.5 L129, 1190.5 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M117, 594 L117 1267 Q117 1271
+                121 1271
+                L129 1271 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M129, 1268 L137, 1271 L129, 1274 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M167, 1301 L167 1322 Q167 1326
+                171 1326
+                L179 1326 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M179, 1323 L187, 1326 L179, 1329 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M630.4, 1326 L646.4 1326  Q650.4 1326
+                650.4 1322
+                L650.4 1229 Q650.4 1221
+                646.4 1221
+                L175 1221  Q167 1221
+                167 1225
+                L167 1233"
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M164, 1233 L167, 1241 L170, 1233 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M630.4, 1326 L696.4 1326  Q700.4 1326
+                700.4 1322
+                L700.4 522 Q700.4 514
+                696.4 514
+                L125 514  Q117 514
+                117 518
+                L117 526"
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M114, 526 L117, 534 L120, 526 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M68.5, 110 L68.5 1370.5 Q68.5 1374.5
+                72.5 1374.5
+                L79 1374.5 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M79, 1371.5 L87, 1374.5 L79, 1377.5 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M68.5, 110 L68.5 1434 Q68.5 1438
+                72.5 1438
+                L79 1438 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M79, 1435 L87, 1438 L79, 1441 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M117, 1468 L117 1524 Q117 1528
+                121 1528
+                L129 1528 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M129, 1525 L137, 1528 L129, 1531 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M167, 1558 L167 1579 Q167 1583
+                171 1583
+                L179 1583 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M179, 1580 L187, 1583 L179, 1586 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M583.5999999999999, 1583 L599.5999999999999 1583  Q603.5999999999999 1583
+                603.5999999999999 1579
+                L603.5999999999999 1486 Q603.5999999999999 1478
+                599.5999999999999 1478
+                L175 1478  Q167 1478
+                167 1482
+                L167 1490"
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M164, 1490 L167, 1498 L170, 1490 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M68.5, 110 L68.5 1644 Q68.5 1648
+                72.5 1648
+                L79 1648 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M79, 1645 L87, 1648 L79, 1651 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M117, 1678 L117 1699 Q117 1703
+                121 1703
+                L129 1703 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M129, 1700 L137, 1703 L129, 1706 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M117, 1678 L117 1747.5 Q117 1751.5
+                121 1751.5
+                L129 1751.5 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M129, 1748.5 L137, 1751.5 L129, 1754.5 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M117, 1678 L117 1796 Q117 1800
+                121 1800
+                L129 1800 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M129, 1797 L137, 1800 L129, 1803 Z" 
+        fill="#333" />
+            </g>
+            </svg>

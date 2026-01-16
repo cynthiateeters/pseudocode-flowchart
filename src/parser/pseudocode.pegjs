@@ -49,6 +49,7 @@ Parameters
 Statement
   = IfStatement
   / WhileLoop
+  / ForEachLoop
   / ForLoop
   / RepeatLoop
   / Assignment
@@ -96,6 +97,24 @@ ElseClause
 WhileLoop
   = "WHILE"i _ condition:Condition _ ("DO"i _)? statements:Statement* _ ("ENDWHILE"i / "END"i _ "WHILE"i) _
     { return node('Loop', 'while ' + condition, statements); }
+
+// FOR EACH loop: FOR EACH item IN collection ... END FOR
+ForEachLoop
+  = "FOR"i _ "EACH"i _ variable:Identifier _ "IN"i _ collection:ForEachCollection _ ("DO"i _)? statements:Statement* _ ("ENDFOR"i / "END"i _ "FOR"i) _
+    { return node('Loop', 'for each ' + variable + ' in ' + collection, statements); }
+
+// Collection expression for FOR EACH - stops at DO or newline
+ForEachCollection
+  = chars:ForEachCollectionPart+
+    { return chars.join('').trim(); }
+
+ForEachCollectionPart
+  = PropertyAccess
+  / CallExpression
+  / ParenExpr
+  / ArrayLiteral
+  / !("DO"i ![\w]) char:[^ \t\n\r\(\)\[\]] { return char; }
+  / [ \t]+ { return ' '; }
 
 // FOR loop: FOR i = start TO end STEP step ... NEXT i
 ForLoop
@@ -146,8 +165,13 @@ Assignment
     { return node('Assignment', 'calculate ' + expression); }
 
 VariableRef
-  = name:Identifier index:ArrayIndex?
+  = name:IdentifierWithProperty index:ArrayIndex?
     { return index ? name + index : name; }
+
+// Identifier with optional property access (object.property.subproperty)
+IdentifierWithProperty
+  = first:Identifier rest:("." Identifier)*
+    { return rest.length > 0 ? first + rest.map(r => '.' + r[1]).join('') : first; }
 
 ArrayIndex
   = "[" _ expr:Expression _ "]"
@@ -256,8 +280,14 @@ ExpressionPart
   / ParenExpr
   / StringLiteral
   / ArrayLiteral
+  / PropertyAccess
   / [^,\n\r\(\)\[\]"] { return text(); }
   / ArrayAccess
+
+// Property access: object.property or object.property.subproperty
+PropertyAccess
+  = first:Identifier "." rest:Identifier tail:("." Identifier)*
+    { return first + '.' + rest + tail.map(t => '.' + t[1]).join(''); }
 
 CallExpression
   = "CALL"i _ name:Identifier _ args:Arguments

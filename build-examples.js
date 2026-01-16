@@ -20,7 +20,8 @@ const categories = [
     { id: '04-functions', name: 'Functions' },
     { id: '05-io-operations', name: 'Input/Output' },
     { id: '06-data-operations', name: 'Data operations' },
-    { id: '09-complete-programs', name: 'Complete programs' }
+    { id: '09-complete-programs', name: 'Complete programs' },
+    { id: '10-workflows', name: 'Workflows' }
 ];
 
 // Files to exclude (test files, extended syntax)
@@ -39,7 +40,8 @@ const fileOrder = {
     '04-functions': ['function-basic.pseudo', 'function-parameters.pseudo', 'function-return.pseudo', 'function-calls.pseudo', 'recursion.pseudo'],
     '05-io-operations': ['display-print.pseudo', 'input-output.pseudo', 'read-write.pseudo', 'validation.pseudo'],
     '06-data-operations': ['arrays.pseudo', 'set-calculate.pseudo', 'sorting.pseudo', 'binary-search.pseudo'],
-    '09-complete-programs': ['secret-number-simple.pseudo', 'temperature-converter.pseudo', 'tip-calculator.pseudo', 'simple-quiz.pseudo', 'calculator.pseudo', 'login-system.pseudo', 'student-grades.pseudo', 'shopping-cart.pseudo', 'secret-number.pseudo']
+    '09-complete-programs': ['secret-number-simple.pseudo', 'temperature-converter.pseudo', 'tip-calculator.pseudo', 'simple-quiz.pseudo', 'calculator.pseudo', 'login-system.pseudo', 'student-grades.pseudo', 'shopping-cart.pseudo', 'secret-number.pseudo'],
+    '10-workflows': ['contributor-workflow.pseudo', 'git-feature-workflow.pseudo', 'user-registration.pseudo', 'code-review-checklist.pseudo', 'order-fulfillment.pseudo', 'ci-cd-pipeline.pseudo', 'student-submission.pseudo', 'validation-pipeline.pseudo']
 };
 
 /**
