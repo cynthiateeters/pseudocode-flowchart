@@ -1,0 +1,67 @@
+// Magic Quotes Build System Validation Pipeline
+// Shows the automated validation that runs on each contribution
+
+ALGORITHM ValidateContribution(dataDirectory)
+BEGIN
+    // Initialize
+    SET files TO CALL FindFiles(dataDirectory, "quote-*.json")
+    SET allIDs TO CALL CreateEmptySet()
+    SET errors TO CALL CreateEmptyList()
+
+    // Process each file
+    FOR EACH file IN files DO
+        SET content TO CALL ParseJSON(file)
+        CALL ValidateFile(content, errors)
+
+        // Check each entry in this file
+        FOR EACH entry IN content.entries DO
+            IF CALL Contains(allIDs, entry.id) THEN
+                CALL AddError(errors, "Duplicate ID")
+            ELSE
+                CALL AddToSet(allIDs, entry.id)
+            END IF
+
+            CALL ValidateEntry(entry, errors)
+        END FOR
+    END FOR
+
+    // Report results
+    IF errors.count = 0 THEN
+        CALL GenerateManifest(files)
+        DISPLAY "Validation passed!"
+        RETURN true
+    ELSE
+        DISPLAY "Validation failed"
+        RETURN false
+    END IF
+END
+
+PROCEDURE ValidateFile(content, errors)
+BEGIN
+    IF content.author.length > 100 THEN
+        CALL AddError(errors, "Author too long")
+    END IF
+
+    IF content.about.length > 200 THEN
+        CALL AddError(errors, "About too long")
+    END IF
+
+    IF content.entries.count > 25 THEN
+        CALL AddError(errors, "Too many entries")
+    END IF
+END
+
+PROCEDURE ValidateEntry(entry, errors)
+BEGIN
+    IF entry.text.length > 500 THEN
+        CALL AddError(errors, "Quote too long")
+    END IF
+
+    IF CALL ContainsURL(entry.text) THEN
+        CALL AddError(errors, "URLs not allowed")
+    END IF
+
+    IF CALL ContainsEmail(entry.text) THEN
+        CALL AddError(errors, "Emails not allowed")
+    END IF
+END
