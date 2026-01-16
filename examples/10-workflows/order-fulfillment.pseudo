@@ -1,0 +1,78 @@
+// Order Fulfillment Workflow
+// E-commerce order processing from purchase to delivery
+
+ALGORITHM ProcessOrder(orderId)
+BEGIN
+    SET order TO CALL GetOrder(orderId)
+    DISPLAY "Processing order #" + orderId
+
+    // Verify inventory for all items
+    SET inventoryOk TO true
+    FOR EACH item IN order.items DO
+        SET available TO CALL CheckInventory(item.productId)
+
+        IF available < item.quantity THEN
+            SET inventoryOk TO false
+            DISPLAY "Insufficient stock: " + item.name
+            CALL NotifyCustomer(order.customerId, "Item unavailable: " + item.name)
+        END IF
+    END FOR
+
+    IF NOT inventoryOk THEN
+        SET order.status TO "cancelled"
+        CALL SaveOrder(order)
+        CALL RefundPayment(order.paymentId)
+        RETURN "cancelled"
+    END IF
+
+    // Process payment
+    SET paymentResult TO CALL ChargePayment(order.paymentId, order.total)
+
+    IF NOT paymentResult.success THEN
+        SET order.status TO "payment_failed"
+        CALL SaveOrder(order)
+        CALL NotifyCustomer(order.customerId, "Payment failed: " + paymentResult.error)
+        RETURN "payment_failed"
+    END IF
+
+    SET order.status TO "paid"
+    CALL SaveOrder(order)
+
+    // Reserve inventory
+    FOR EACH item IN order.items DO
+        CALL ReserveInventory(item.productId, item.quantity)
+    END FOR
+
+    // Create shipment
+    SET shipment.orderId TO orderId
+    SET shipment.address TO order.shippingAddress
+    SET shipment.items TO order.items
+    SET shipment.carrier TO CALL SelectCarrier(order.shippingMethod)
+
+    SET label TO CALL GenerateShippingLabel(shipment)
+    SET shipment.trackingNumber TO label.trackingNumber
+
+    CALL SaveShipment(shipment)
+
+    // Update order status
+    SET order.status TO "shipped"
+    SET order.trackingNumber TO shipment.trackingNumber
+    CALL SaveOrder(order)
+
+    // Notify customer
+    CALL SendShippingConfirmation(order.customerId, order)
+
+    // Deduct inventory
+    FOR EACH item IN order.items DO
+        CALL DeductInventory(item.productId, item.quantity)
+
+        // Check for low stock alert
+        SET remaining TO CALL CheckInventory(item.productId)
+        IF remaining < 10 THEN
+            CALL NotifyWarehouse("Low stock alert: " + item.name)
+        END IF
+    END FOR
+
+    DISPLAY "Order #" + orderId + " shipped!"
+    RETURN "shipped"
+END

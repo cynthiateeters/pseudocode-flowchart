@@ -1,0 +1,86 @@
+// User Registration Workflow
+// Validates input and creates new user account
+
+ALGORITHM RegisterUser()
+BEGIN
+    DISPLAY "Welcome! Please create your account."
+
+    // Collect user information
+    SET user.email TO CALL GetInput("Email address")
+    SET user.password TO CALL GetInput("Password")
+    SET user.confirmPassword TO CALL GetInput("Confirm password")
+    SET user.name TO CALL GetInput("Full name")
+
+    SET errors TO CALL CreateEmptyList()
+
+    // Validate email
+    IF NOT CALL IsValidEmail(user.email) THEN
+        CALL AddError(errors, "Invalid email format")
+    ELSEIF CALL EmailExists(user.email) THEN
+        CALL AddError(errors, "Email already registered")
+    END IF
+
+    // Validate password strength
+    IF CALL Length(user.password) < 8 THEN
+        CALL AddError(errors, "Password must be at least 8 characters")
+    END IF
+
+    IF NOT CALL ContainsUppercase(user.password) THEN
+        CALL AddError(errors, "Password must contain uppercase letter")
+    END IF
+
+    IF NOT CALL ContainsNumber(user.password) THEN
+        CALL AddError(errors, "Password must contain a number")
+    END IF
+
+    IF user.password <> user.confirmPassword THEN
+        CALL AddError(errors, "Passwords do not match")
+    END IF
+
+    // Validate name
+    IF CALL Length(user.name) < 2 THEN
+        CALL AddError(errors, "Name is required")
+    END IF
+
+    // Check for validation errors
+    IF errors.count > 0 THEN
+        DISPLAY "Registration failed:"
+        FOR EACH error IN errors DO
+            DISPLAY "  - " + error
+        END FOR
+        RETURN false
+    END IF
+
+    // Create account
+    SET user.id TO CALL GenerateUUID()
+    SET user.passwordHash TO CALL HashPassword(user.password)
+    SET user.createdAt TO CALL GetCurrentTime()
+    SET user.verified TO false
+
+    CALL SaveUser(user)
+
+    // Send verification email
+    SET token TO CALL GenerateVerificationToken(user.id)
+    CALL SendVerificationEmail(user.email, token)
+
+    DISPLAY "Account created! Check your email to verify."
+    RETURN true
+END
+
+PROCEDURE VerifyEmail(token)
+BEGIN
+    SET userId TO CALL ValidateToken(token)
+
+    IF userId = null THEN
+        DISPLAY "Invalid or expired verification link"
+        RETURN false
+    END IF
+
+    SET user TO CALL GetUserById(userId)
+    SET user.verified TO true
+    SET user.verifiedAt TO CALL GetCurrentTime()
+    CALL SaveUser(user)
+
+    DISPLAY "Email verified! You can now log in."
+    RETURN true
+END

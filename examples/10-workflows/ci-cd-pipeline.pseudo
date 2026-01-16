@@ -1,0 +1,128 @@
+// CI/CD Pipeline Workflow
+// Automated build, test, and deployment process
+
+ALGORITHM RunPipeline(commitHash, branch)
+BEGIN
+    DISPLAY "Starting pipeline for " + branch + " at " + commitHash
+
+    SET pipeline.id TO CALL GenerateId()
+    SET pipeline.status TO "running"
+    SET pipeline.startTime TO CALL GetCurrentTime()
+
+    // Stage 1: Build
+    DISPLAY "Stage 1: Building application..."
+    SET buildResult TO CALL RunBuild(commitHash)
+
+    IF NOT buildResult.success THEN
+        SET pipeline.status TO "failed"
+        SET pipeline.failedStage TO "build"
+        CALL NotifyTeam("Build failed: " + buildResult.error)
+        RETURN "build_failed"
+    END IF
+
+    SET pipeline.artifactPath TO buildResult.artifactPath
+
+    // Stage 2: Unit Tests
+    DISPLAY "Stage 2: Running unit tests..."
+    SET unitResults TO CALL RunUnitTests(pipeline.artifactPath)
+
+    IF unitResults.failed > 0 THEN
+        DISPLAY "Failed tests:"
+        FOR EACH test IN unitResults.failures DO
+            DISPLAY "  - " + test.name + ": " + test.error
+        END FOR
+        SET pipeline.status TO "failed"
+        SET pipeline.failedStage TO "unit_tests"
+        CALL NotifyTeam("Unit tests failed")
+        RETURN "tests_failed"
+    END IF
+
+    DISPLAY "Unit tests: " + unitResults.passed + " passed"
+
+    // Stage 3: Integration Tests
+    DISPLAY "Stage 3: Running integration tests..."
+    SET integrationResults TO CALL RunIntegrationTests(pipeline.artifactPath)
+
+    IF integrationResults.failed > 0 THEN
+        SET pipeline.status TO "failed"
+        SET pipeline.failedStage TO "integration_tests"
+        CALL NotifyTeam("Integration tests failed")
+        RETURN "tests_failed"
+    END IF
+
+    // Stage 4: Security Scan
+    DISPLAY "Stage 4: Running security scan..."
+    SET securityResults TO CALL RunSecurityScan(pipeline.artifactPath)
+
+    FOR EACH vuln IN securityResults.vulnerabilities DO
+        IF vuln.severity = "critical" OR vuln.severity = "high" THEN
+            DISPLAY "Critical vulnerability: " + vuln.description
+            SET pipeline.status TO "failed"
+            SET pipeline.failedStage TO "security"
+            CALL NotifyTeam("Security scan found critical issues")
+            RETURN "security_failed"
+        END IF
+    END FOR
+
+    // Stage 5: Deploy
+    IF branch = "main" THEN
+        SET targetEnv TO "production"
+    ELSEIF branch = "develop" THEN
+        SET targetEnv TO "staging"
+    ELSE
+        DISPLAY "Skipping deploy for branch: " + branch
+        SET pipeline.status TO "success"
+        RETURN "success_no_deploy"
+    END IF
+
+    DISPLAY "Stage 5: Deploying to " + targetEnv + "..."
+
+    // Create deployment
+    SET deployment.environment TO targetEnv
+    SET deployment.artifactPath TO pipeline.artifactPath
+    SET deployment.version TO commitHash
+
+    SET deployResult TO CALL Deploy(deployment)
+
+    IF NOT deployResult.success THEN
+        DISPLAY "Deployment failed, initiating rollback..."
+        CALL Rollback(targetEnv)
+        SET pipeline.status TO "failed"
+        SET pipeline.failedStage TO "deploy"
+        CALL NotifyTeam("Deployment to " + targetEnv + " failed")
+        RETURN "deploy_failed"
+    END IF
+
+    // Health check
+    SET healthy TO false
+    SET attempts TO 0
+
+    WHILE NOT healthy AND attempts < 5 DO
+        SET attempts TO attempts + 1
+        SET health TO CALL CheckHealth(targetEnv)
+
+        IF health.status = "healthy" THEN
+            SET healthy TO true
+        ELSE
+            DISPLAY "Health check attempt " + attempts + " failed"
+            CALL Wait(30)
+        END IF
+    END WHILE
+
+    IF NOT healthy THEN
+        DISPLAY "Health checks failed, rolling back..."
+        CALL Rollback(targetEnv)
+        SET pipeline.status TO "failed"
+        CALL NotifyTeam("Deployment unhealthy, rolled back")
+        RETURN "health_check_failed"
+    END IF
+
+    // Success
+    SET pipeline.status TO "success"
+    SET pipeline.endTime TO CALL GetCurrentTime()
+    CALL SavePipeline(pipeline)
+    CALL NotifyTeam("Deployment to " + targetEnv + " successful!")
+
+    DISPLAY "Pipeline completed successfully!"
+    RETURN "success"
+END

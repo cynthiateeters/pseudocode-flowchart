@@ -31,7 +31,7 @@ pseudo2flowchart examples/01-basics/hello-world.pseudo
 ### As a library
 
 ```javascript
-import { convertPseudocodeToSvg } from 'pseudocode-flowchart';
+import { convertPseudocodeToSvg } from "pseudocode-flowchart";
 
 const pseudocode = `
 BEGIN
@@ -47,11 +47,11 @@ const svg = convertPseudocodeToSvg(pseudocode);
 
 ```javascript
 import {
-  convertPseudocodeToSvg,      // Pseudocode string → SVG string
+  convertPseudocodeToSvg, // Pseudocode string → SVG string
   convertPseudocodeToFlowTree, // Pseudocode string → flow tree object
-  convertFlowTreeToSvg,        // Flow tree → SVG string
-  createSVGRender              // For custom themes and rendering options
-} from 'pseudocode-flowchart';
+  convertFlowTreeToSvg, // Flow tree → SVG string
+  createSVGRender, // For custom themes and rendering options
+} from "pseudocode-flowchart";
 ```
 
 ## Supported pseudocode syntax
@@ -103,6 +103,11 @@ FOR i = 1 TO 10 STEP 1
     statements
 NEXT i
 
+// For each loop (iterate over collections)
+FOR EACH item IN collection DO
+    statements
+END FOR
+
 // Repeat until
 REPEAT
     statements
@@ -114,6 +119,7 @@ UNTIL condition
 ```
 SET variable = value
 SET variable TO value
+SET object.property TO value
 INPUT variable
 READ variable
 READ variable FROM "filename"
@@ -127,6 +133,16 @@ BREAK
 CONTINUE
 ```
 
+### Property access
+
+```
+// Access object properties with dot notation
+SET result TO object.property
+SET value TO object.property.subproperty
+IF user.isActive THEN
+FOR EACH item IN order.items DO
+```
+
 ### Comments
 
 ```
@@ -138,17 +154,17 @@ CONTINUE
 
 ## Flowchart shapes
 
-| Pseudocode construct | Shape |
-|---------------------|-------|
-| BEGIN/END block | Rounded rectangle with vertical edges |
-| FUNCTION | Rounded rectangle with vertical edges |
-| IF/THEN/ELSE | Diamond (condition) |
-| WHILE/FOR/REPEAT | Diamond with loop indicator |
-| RETURN | Rounded rectangle |
-| BREAK/CONTINUE | Small rounded shape |
-| CALL | Rectangle with special styling |
-| SET/INPUT/OUTPUT | Standard rectangle |
-| Program root | Circle |
+| Pseudocode construct      | Shape                                 |
+| ------------------------- | ------------------------------------- |
+| BEGIN/END block           | Rounded rectangle with vertical edges |
+| FUNCTION                  | Rounded rectangle with vertical edges |
+| IF/THEN/ELSE              | Diamond (condition)                   |
+| WHILE/FOR/FOR EACH/REPEAT | Diamond with loop indicator           |
+| RETURN                    | Rounded rectangle                     |
+| BREAK/CONTINUE            | Small rounded shape                   |
+| CALL                      | Rectangle with special styling        |
+| SET/INPUT/OUTPUT          | Standard rectangle                    |
+| Program root              | Circle                                |
 
 ## Live editor
 
@@ -158,7 +174,7 @@ Write pseudocode and see the flowchart update in real-time.
 
 ## Examples
 
-The `examples/` directory contains 46 pseudocode files organized by topic:
+The `examples/` directory contains 54 pseudocode files organized by topic:
 
 ```
 examples/
@@ -170,7 +186,8 @@ examples/
 ├── 06-data-operations/  # Arrays, calculations, sorting, binary search
 ├── 07-web-operations/   # API examples (extended syntax)
 ├── 08-classes/          # Class definitions (extended syntax)
-└── 09-complete-programs/# Calculator, login, quiz, tip calculator, and more
+├── 09-complete-programs/# Calculator, login, quiz, tip calculator, and more
+└── 10-workflows/        # Multi-step processes (CI/CD, Git workflow, order fulfillment)
 ```
 
 Try converting an example:

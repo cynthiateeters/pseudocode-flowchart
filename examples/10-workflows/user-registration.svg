@@ -1,0 +1,1025 @@
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+                <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" 
+                width="606" height="2461" shape-rendering="optimizeSpeed">
+                
+            <g>
+                <rect x="50" y="80"
+            width="159.2" height="30"
+            style="fill:#a5d6a7; stroke:#444; stroke-width:1" />
+                    
+                <line x1="60" y1="80" x2="60" y2="110"
+                style="fill:#a5d6a7; stroke:#444; stroke-width:1" />
+                <line x1="199.2" y1="80" x2="199.2" y2="110"
+                style="fill:#a5d6a7; stroke:#444; stroke-width:1" />
+             
+                <title>RegisterUser()</title>
+            <text x="75" y="100"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="75" y="100">RegisterUser()</tspan>
+            </text>
+                
+            </g>
+                <g>
+                   <rect x="87" y="128.5"
+            width="381" height="30"
+            rx="3" ry="3"
+            style="fill:#90caf9; stroke:#444; stroke-width:1" />
+                   <title>output &quot;Welcome! Please create your account.&quot;</title>
+            <text x="102" y="148.5"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="102" y="148.5">output &quot;Welcome! Please create your account.&quot;</tspan>
+            </text>
+                   
+                   
+                </g>
+                <g>
+                   <rect x="87" y="177"
+            width="365.4" height="30"
+            rx="3" ry="3"
+            style="fill:#90caf9; stroke:#444; stroke-width:1" />
+                   <title>user.email ← call GetInput(&quot;Email address&quot;)</title>
+            <text x="102" y="197"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="102" y="197">user.email ← call GetInput(&quot;Email address&quot;)</tspan>
+            </text>
+                   
+                   
+                </g>
+                <g>
+                   <rect x="87" y="225.5"
+            width="349.8" height="30"
+            rx="3" ry="3"
+            style="fill:#90caf9; stroke:#444; stroke-width:1" />
+                   <title>user.password ← call GetInput(&quot;Password&quot;)</title>
+            <text x="102" y="245.5"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="102" y="245.5">user.password ← call GetInput(&quot;Password&quot;)</tspan>
+            </text>
+                   
+                   
+                </g>
+                <g>
+                   <rect x="87" y="274"
+            width="443.4" height="30"
+            rx="3" ry="3"
+            style="fill:#90caf9; stroke:#444; stroke-width:1" />
+                   <title>user.confirmPassword ← call GetInput(&quot;Confirm password&quot;)</title>
+            <text x="102" y="294"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="102" y="294">user.confirmPassword ← call GetInput(&quot;Confirm pass...</tspan>
+            </text>
+                   
+                   
+                </g>
+                <g>
+                   <rect x="87" y="322.5"
+            width="326.4" height="30"
+            rx="3" ry="3"
+            style="fill:#90caf9; stroke:#444; stroke-width:1" />
+                   <title>user.name ← call GetInput(&quot;Full name&quot;)</title>
+            <text x="102" y="342.5"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="102" y="342.5">user.name ← call GetInput(&quot;Full name&quot;)</tspan>
+            </text>
+                   
+                   
+                </g>
+                <g>
+                   <rect x="87" y="371"
+            width="271.79999999999995" height="30"
+            rx="3" ry="3"
+            style="fill:#90caf9; stroke:#444; stroke-width:1" />
+                   <title>errors ← call CreateEmptyList()</title>
+            <text x="102" y="391"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="102" y="391">errors ← call CreateEmptyList()</tspan>
+            </text>
+                   
+                   
+                </g><g>
+            <rect x="117" y="434.5"
+            width="317.4" height="30"
+            rx="3" ry="3"
+            style="fill:#ce93d8; stroke:#444; stroke-width:1" />                
+            <polygon points="87,449.5 117,419.5 147,449.5 117,479.5"
+            style="fill:#ce93d8; stroke:#444; stroke-width:1" />
+            <title>NOT call IsValidEmail(user.email)</title>
+            <text x="162" y="454.5"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="162" y="454.5">NOT call IsValidEmail(user.email)</tspan>
+            </text>
+            
+            <text x="109.2" y="454.5"
+        font-family="monospace" font-size="13" fill="#222">if</text> <text x="124.8" y="481.45"
+        font-family="monospace" font-size="13" fill="#222">+</text> 
+        </g>
+                <g>
+                   <rect x="137" y="489.5"
+            width="381" height="30"
+            rx="2" ry="2"
+            style="fill:#C5E1A5; stroke:#444; stroke-width:1" />
+                   <title>call AddError(errors, &quot;Invalid email format&quot;)</title>
+            <text x="152" y="509.5"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="152" y="509.5">call AddError(errors, &quot;Invalid email format&quot;)</tspan>
+            </text>
+                   
+                   
+                </g><g>
+            <rect x="117" y="554.5"
+            width="294" height="30"
+            rx="3" ry="3"
+            style="fill:#ce93d8; stroke:#444; stroke-width:1" />                
+            <polygon points="87,569.5 117,539.5 147,569.5 117,599.5"
+            style="fill:#ce93d8; stroke:#444; stroke-width:1" />
+            <title>call Length(user.password) &lt; 8</title>
+            <text x="162" y="574.5"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="162" y="574.5">call Length(user.password) &lt; 8</tspan>
+            </text>
+            
+            <text x="109.2" y="574.5"
+        font-family="monospace" font-size="13" fill="#222">if</text> <text x="124.8" y="601.45"
+        font-family="monospace" font-size="13" fill="#222">+</text> 
+        </g>
+                <g>
+                   <rect x="137" y="609.5"
+            width="443.4" height="30"
+            rx="2" ry="2"
+            style="fill:#C5E1A5; stroke:#444; stroke-width:1" />
+                   <title>call AddError(errors, &quot;Password must be at least 8 characters&quot;)</title>
+            <text x="152" y="629.5"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="152" y="629.5">call AddError(errors, &quot;Password must be at least 8...</tspan>
+            </text>
+                   
+                   
+                </g><g>
+            <rect x="117" y="674.5"
+            width="379.8" height="30"
+            rx="3" ry="3"
+            style="fill:#ce93d8; stroke:#444; stroke-width:1" />                
+            <polygon points="87,689.5 117,659.5 147,689.5 117,719.5"
+            style="fill:#ce93d8; stroke:#444; stroke-width:1" />
+            <title>NOT call ContainsUppercase(user.password)</title>
+            <text x="162" y="694.5"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="162" y="694.5">NOT call ContainsUppercase(user.password)</tspan>
+            </text>
+            
+            <text x="109.2" y="694.5"
+        font-family="monospace" font-size="13" fill="#222">if</text> <text x="124.8" y="721.45"
+        font-family="monospace" font-size="13" fill="#222">+</text> 
+        </g>
+                <g>
+                   <rect x="137" y="729.5"
+            width="443.4" height="30"
+            rx="2" ry="2"
+            style="fill:#C5E1A5; stroke:#444; stroke-width:1" />
+                   <title>call AddError(errors, &quot;Password must contain uppercase letter&quot;)</title>
+            <text x="152" y="749.5"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="152" y="749.5">call AddError(errors, &quot;Password must contain upper...</tspan>
+            </text>
+                   
+                   
+                </g><g>
+            <rect x="117" y="794.5"
+            width="356.4" height="30"
+            rx="3" ry="3"
+            style="fill:#ce93d8; stroke:#444; stroke-width:1" />                
+            <polygon points="87,809.5 117,779.5 147,809.5 117,839.5"
+            style="fill:#ce93d8; stroke:#444; stroke-width:1" />
+            <title>NOT call ContainsNumber(user.password)</title>
+            <text x="162" y="814.5"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="162" y="814.5">NOT call ContainsNumber(user.password)</tspan>
+            </text>
+            
+            <text x="109.2" y="814.5"
+        font-family="monospace" font-size="13" fill="#222">if</text> <text x="124.8" y="841.45"
+        font-family="monospace" font-size="13" fill="#222">+</text> 
+        </g>
+                <g>
+                   <rect x="137" y="849.5"
+            width="443.4" height="30"
+            rx="2" ry="2"
+            style="fill:#C5E1A5; stroke:#444; stroke-width:1" />
+                   <title>call AddError(errors, &quot;Password must contain a number&quot;)</title>
+            <text x="152" y="869.5"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="152" y="869.5">call AddError(errors, &quot;Password must contain a num...</tspan>
+            </text>
+                   
+                   
+                </g><g>
+            <rect x="117" y="914.5"
+            width="348.59999999999997" height="30"
+            rx="3" ry="3"
+            style="fill:#ce93d8; stroke:#444; stroke-width:1" />                
+            <polygon points="87,929.5 117,899.5 147,929.5 117,959.5"
+            style="fill:#ce93d8; stroke:#444; stroke-width:1" />
+            <title>user.password &lt;&gt; user.confirmPassword</title>
+            <text x="162" y="934.5"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="162" y="934.5">user.password &lt;&gt; user.confirmPassword</tspan>
+            </text>
+            
+            <text x="109.2" y="934.5"
+        font-family="monospace" font-size="13" fill="#222">if</text> <text x="124.8" y="961.45"
+        font-family="monospace" font-size="13" fill="#222">+</text> 
+        </g>
+                <g>
+                   <rect x="137" y="969.5"
+            width="396.59999999999997" height="30"
+            rx="2" ry="2"
+            style="fill:#C5E1A5; stroke:#444; stroke-width:1" />
+                   <title>call AddError(errors, &quot;Passwords do not match&quot;)</title>
+            <text x="152" y="989.5"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="152" y="989.5">call AddError(errors, &quot;Passwords do not match&quot;)</tspan>
+            </text>
+                   
+                   
+                </g><g>
+            <rect x="117" y="1034.5"
+            width="262.79999999999995" height="30"
+            rx="3" ry="3"
+            style="fill:#ce93d8; stroke:#444; stroke-width:1" />                
+            <polygon points="87,1049.5 117,1019.5 147,1049.5 117,1079.5"
+            style="fill:#ce93d8; stroke:#444; stroke-width:1" />
+            <title>call Length(user.name) &lt; 2</title>
+            <text x="162" y="1054.5"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="162" y="1054.5">call Length(user.name) &lt; 2</tspan>
+            </text>
+            
+            <text x="109.2" y="1054.5"
+        font-family="monospace" font-size="13" fill="#222">if</text> <text x="124.8" y="1081.45"
+        font-family="monospace" font-size="13" fill="#222">+</text> 
+        </g>
+                <g>
+                   <rect x="137" y="1089.5"
+            width="349.8" height="30"
+            rx="2" ry="2"
+            style="fill:#C5E1A5; stroke:#444; stroke-width:1" />
+                   <title>call AddError(errors, &quot;Name is required&quot;)</title>
+            <text x="152" y="1109.5"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="152" y="1109.5">call AddError(errors, &quot;Name is required&quot;)</tspan>
+            </text>
+                   
+                   
+                </g><g>
+            <rect x="117" y="1154.5"
+            width="184.8" height="30"
+            rx="3" ry="3"
+            style="fill:#ce93d8; stroke:#444; stroke-width:1" />                
+            <polygon points="87,1169.5 117,1139.5 147,1169.5 117,1199.5"
+            style="fill:#ce93d8; stroke:#444; stroke-width:1" />
+            <title>errors.count &gt; 0</title>
+            <text x="162" y="1174.5"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="162" y="1174.5">errors.count &gt; 0</tspan>
+            </text>
+            
+            <text x="109.2" y="1174.5"
+        font-family="monospace" font-size="13" fill="#222">if</text> <text x="124.8" y="1201.45"
+        font-family="monospace" font-size="13" fill="#222">+</text> 
+        </g>
+                <g>
+                   <rect x="137" y="1209.5"
+            width="256.2" height="30"
+            rx="3" ry="3"
+            style="fill:#90caf9; stroke:#444; stroke-width:1" />
+                   <title>output &quot;Registration failed:&quot;</title>
+            <text x="152" y="1229.5"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="152" y="1229.5">output &quot;Registration failed:&quot;</tspan>
+            </text>
+                   
+                   
+                </g><g>
+
+            <rect x="167" y="1293"
+            width="247.2" height="30"
+            rx="3" ry="3"
+            style="fill:#b39ddb; stroke:#444; stroke-width:1" />
+            <polygon points="137,1308 167,1278 197,1308 167,1338"
+            style="fill:#b39ddb; stroke:#444; stroke-width:1" />
+                
+            <title>for each error in errors</title>
+            <text x="212" y="1313"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="212" y="1313">for each error in errors</tspan>
+            </text>
+            
+            <text x="155.3" y="1313"
+        font-family="monospace" font-size="13" fill="#222">for</text>
+        </g>
+                <g>
+                   <rect x="187" y="1348"
+            width="193.79999999999998" height="30"
+            rx="3" ry="3"
+            style="fill:#90caf9; stroke:#444; stroke-width:1" />
+                   <title>output &quot;  - &quot; + error</title>
+            <text x="202" y="1368"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="202" y="1368">output &quot;  - &quot; + error</tspan>
+            </text>
+                   
+                   
+                </g>
+            <g>
+                <rect x="137" y="1396.5"
+            width="123.6" height="30"
+            rx="3" ry="3"
+            style="fill:#90caf9; stroke:#444; stroke-width:1" />
+                
+                <line x1="260.6" y1="1406.5" x2="265.6" y2="1406.5"
+                style="fill:#a5d6a7; stroke:#444; stroke-width:1" />
+                
+                <line x1="260.6" y1="1416.5" x2="265.6" y2="1416.5"
+                style="fill:#a5d6a7; stroke:#444; stroke-width:1" />
+
+                <path d="M265.6, 1400.5 L281.6, 1411.5 L265.6, 1422.5 Z" 
+        fill="#a5d6a7" stroke="#444" stroke-width="1" />
+                             
+                <title>return false</title>
+            <text x="152" y="1416.5"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="152" y="1416.5">return false</tspan>
+            </text>
+                
+            </g>
+                <g>
+                   <rect x="87" y="1446.5"
+            width="256.2" height="30"
+            rx="3" ry="3"
+            style="fill:#90caf9; stroke:#444; stroke-width:1" />
+                   <title>user.id ← call GenerateUUID()</title>
+            <text x="102" y="1466.5"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="102" y="1466.5">user.id ← call GenerateUUID()</tspan>
+            </text>
+                   
+                   
+                </g>
+                <g>
+                   <rect x="87" y="1495"
+            width="443.4" height="30"
+            rx="3" ry="3"
+            style="fill:#90caf9; stroke:#444; stroke-width:1" />
+                   <title>user.passwordHash ← call HashPassword(user.password)</title>
+            <text x="102" y="1515"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="102" y="1515">user.passwordHash ← call HashPassword(user.passwor...</tspan>
+            </text>
+                   
+                   
+                </g>
+                <g>
+                   <rect x="87" y="1543.5"
+            width="326.4" height="30"
+            rx="3" ry="3"
+            style="fill:#90caf9; stroke:#444; stroke-width:1" />
+                   <title>user.createdAt ← call GetCurrentTime()</title>
+            <text x="102" y="1563.5"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="102" y="1563.5">user.createdAt ← call GetCurrentTime()</tspan>
+            </text>
+                   
+                   
+                </g>
+                <g>
+                   <rect x="87" y="1592"
+            width="193.79999999999998" height="30"
+            rx="3" ry="3"
+            style="fill:#90caf9; stroke:#444; stroke-width:1" />
+                   <title>user.verified ← false</title>
+            <text x="102" y="1612"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="102" y="1612">user.verified ← false</tspan>
+            </text>
+                   
+                   
+                </g>
+                <g>
+                   <rect x="87" y="1640.5"
+            width="178.2" height="30"
+            rx="2" ry="2"
+            style="fill:#C5E1A5; stroke:#444; stroke-width:1" />
+                   <title>call SaveUser(user)</title>
+            <text x="102" y="1660.5"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="102" y="1660.5">call SaveUser(user)</tspan>
+            </text>
+                   
+                   
+                </g>
+                <g>
+                   <rect x="87" y="1689"
+            width="396.59999999999997" height="30"
+            rx="3" ry="3"
+            style="fill:#90caf9; stroke:#444; stroke-width:1" />
+                   <title>token ← call GenerateVerificationToken(user.id)</title>
+            <text x="102" y="1709"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="102" y="1709">token ← call GenerateVerificationToken(user.id)</tspan>
+            </text>
+                   
+                   
+                </g>
+                <g>
+                   <rect x="87" y="1737.5"
+            width="381" height="30"
+            rx="2" ry="2"
+            style="fill:#C5E1A5; stroke:#444; stroke-width:1" />
+                   <title>call SendVerificationEmail(user.email, token)</title>
+            <text x="102" y="1757.5"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="102" y="1757.5">call SendVerificationEmail(user.email, token)</tspan>
+            </text>
+                   
+                   
+                </g>
+                <g>
+                   <rect x="87" y="1786"
+            width="443.4" height="30"
+            rx="3" ry="3"
+            style="fill:#90caf9; stroke:#444; stroke-width:1" />
+                   <title>output &quot;Account created! Check your email to verify.&quot;</title>
+            <text x="102" y="1806"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="102" y="1806">output &quot;Account created! Check your email to verif...</tspan>
+            </text>
+                   
+                   
+                </g>
+            <g>
+                <rect x="87" y="1834.5"
+            width="115.80000000000001" height="30"
+            rx="3" ry="3"
+            style="fill:#90caf9; stroke:#444; stroke-width:1" />
+                
+                <line x1="202.8" y1="1844.5" x2="207.8" y2="1844.5"
+                style="fill:#a5d6a7; stroke:#444; stroke-width:1" />
+                
+                <line x1="202.8" y1="1854.5" x2="207.8" y2="1854.5"
+                style="fill:#a5d6a7; stroke:#444; stroke-width:1" />
+
+                <path d="M207.8, 1838.5 L223.8, 1849.5 L207.8, 1860.5 Z" 
+        fill="#a5d6a7" stroke="#444" stroke-width="1" />
+                             
+                <title>return true</title>
+            <text x="102" y="1854.5"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="102" y="1854.5">return true</tspan>
+            </text>
+                
+            </g>
+            <g>
+                <rect x="50" y="1898"
+            width="190.4" height="30"
+            style="fill:#a5d6a7; stroke:#444; stroke-width:1" />
+                    
+                <line x1="60" y1="1898" x2="60" y2="1928"
+                style="fill:#a5d6a7; stroke:#444; stroke-width:1" />
+                <line x1="230.4" y1="1898" x2="230.4" y2="1928"
+                style="fill:#a5d6a7; stroke:#444; stroke-width:1" />
+             
+                <title>VerifyEmail(token)</title>
+            <text x="75" y="1918"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="75" y="1918">VerifyEmail(token)</tspan>
+            </text>
+                
+            </g>
+                <g>
+                   <rect x="87" y="1946.5"
+            width="295.2" height="30"
+            rx="3" ry="3"
+            style="fill:#90caf9; stroke:#444; stroke-width:1" />
+                   <title>userId ← call ValidateToken(token)</title>
+            <text x="102" y="1966.5"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="102" y="1966.5">userId ← call ValidateToken(token)</tspan>
+            </text>
+                   
+                   
+                </g><g>
+            <rect x="117" y="2010"
+            width="161.39999999999998" height="30"
+            rx="3" ry="3"
+            style="fill:#ce93d8; stroke:#444; stroke-width:1" />                
+            <polygon points="87,2025 117,1995 147,2025 117,2055"
+            style="fill:#ce93d8; stroke:#444; stroke-width:1" />
+            <title>userId = null</title>
+            <text x="162" y="2030"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="162" y="2030">userId = null</tspan>
+            </text>
+            
+            <text x="109.2" y="2030"
+        font-family="monospace" font-size="13" fill="#222">if</text> <text x="124.8" y="2056.95"
+        font-family="monospace" font-size="13" fill="#222">+</text> 
+        </g>
+                <g>
+                   <rect x="137" y="2065"
+            width="381" height="30"
+            rx="3" ry="3"
+            style="fill:#90caf9; stroke:#444; stroke-width:1" />
+                   <title>output &quot;Invalid or expired verification link&quot;</title>
+            <text x="152" y="2085"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="152" y="2085">output &quot;Invalid or expired verification link&quot;</tspan>
+            </text>
+                   
+                   
+                </g>
+            <g>
+                <rect x="137" y="2113.5"
+            width="123.6" height="30"
+            rx="3" ry="3"
+            style="fill:#90caf9; stroke:#444; stroke-width:1" />
+                
+                <line x1="260.6" y1="2123.5" x2="265.6" y2="2123.5"
+                style="fill:#a5d6a7; stroke:#444; stroke-width:1" />
+                
+                <line x1="260.6" y1="2133.5" x2="265.6" y2="2133.5"
+                style="fill:#a5d6a7; stroke:#444; stroke-width:1" />
+
+                <path d="M265.6, 2117.5 L281.6, 2128.5 L265.6, 2139.5 Z" 
+        fill="#a5d6a7" stroke="#444" stroke-width="1" />
+                             
+                <title>return false</title>
+            <text x="152" y="2133.5"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="152" y="2133.5">return false</tspan>
+            </text>
+                
+            </g>
+                <g>
+                   <rect x="87" y="2163.5"
+            width="271.79999999999995" height="30"
+            rx="3" ry="3"
+            style="fill:#90caf9; stroke:#444; stroke-width:1" />
+                   <title>user ← call GetUserById(userId)</title>
+            <text x="102" y="2183.5"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="102" y="2183.5">user ← call GetUserById(userId)</tspan>
+            </text>
+                   
+                   
+                </g>
+                <g>
+                   <rect x="87" y="2212"
+            width="186" height="30"
+            rx="3" ry="3"
+            style="fill:#90caf9; stroke:#444; stroke-width:1" />
+                   <title>user.verified ← true</title>
+            <text x="102" y="2232"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="102" y="2232">user.verified ← true</tspan>
+            </text>
+                   
+                   
+                </g>
+                <g>
+                   <rect x="87" y="2260.5"
+            width="334.2" height="30"
+            rx="3" ry="3"
+            style="fill:#90caf9; stroke:#444; stroke-width:1" />
+                   <title>user.verifiedAt ← call GetCurrentTime()</title>
+            <text x="102" y="2280.5"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="102" y="2280.5">user.verifiedAt ← call GetCurrentTime()</tspan>
+            </text>
+                   
+                   
+                </g>
+                <g>
+                   <rect x="87" y="2309"
+            width="178.2" height="30"
+            rx="2" ry="2"
+            style="fill:#C5E1A5; stroke:#444; stroke-width:1" />
+                   <title>call SaveUser(user)</title>
+            <text x="102" y="2329"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="102" y="2329">call SaveUser(user)</tspan>
+            </text>
+                   
+                   
+                </g>
+                <g>
+                   <rect x="87" y="2357.5"
+            width="373.2" height="30"
+            rx="3" ry="3"
+            style="fill:#90caf9; stroke:#444; stroke-width:1" />
+                   <title>output &quot;Email verified! You can now log in.&quot;</title>
+            <text x="102" y="2377.5"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="102" y="2377.5">output &quot;Email verified! You can now log in.&quot;</tspan>
+            </text>
+                   
+                   
+                </g>
+            <g>
+                <rect x="87" y="2406"
+            width="115.80000000000001" height="30"
+            rx="3" ry="3"
+            style="fill:#90caf9; stroke:#444; stroke-width:1" />
+                
+                <line x1="202.8" y1="2416" x2="207.8" y2="2416"
+                style="fill:#a5d6a7; stroke:#444; stroke-width:1" />
+                
+                <line x1="202.8" y1="2426" x2="207.8" y2="2426"
+                style="fill:#a5d6a7; stroke:#444; stroke-width:1" />
+
+                <path d="M207.8, 2410 L223.8, 2421 L207.8, 2432 Z" 
+        fill="#a5d6a7" stroke="#444" stroke-width="1" />
+                             
+                <title>return true</title>
+            <text x="102" y="2426"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="102" y="2426">return true</tspan>
+            </text>
+                
+            </g>
+            <g>
+               <rect x="25" y="13.75"
+            width="84" height="24"
+            style="fill:#fff59d; stroke:#444; stroke-width:1" />
+               <circle cx="25" cy="25" r="15"
+        style="fill:#fff59d; stroke:#444; stroke-width:1" />
+               <title>start</title>
+            <text x="55" y="30"
+                font-family="monospace" font-size="13" fill="#222">
+                <tspan x="55" y="30">start</tspan>
+            </text>
+            </g>
+            <g>
+               <path d="M25, 40 L25 91 Q25 95
+                29 95
+                L42 95 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M42, 92 L50, 95 L42, 98 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M68.5, 110 L68.5 139.5 Q68.5 143.5
+                72.5 143.5
+                L79 143.5 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M79, 140.5 L87, 143.5 L79, 146.5 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M68.5, 110 L68.5 188 Q68.5 192
+                72.5 192
+                L79 192 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M79, 189 L87, 192 L79, 195 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M68.5, 110 L68.5 236.5 Q68.5 240.5
+                72.5 240.5
+                L79 240.5 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M79, 237.5 L87, 240.5 L79, 243.5 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M68.5, 110 L68.5 285 Q68.5 289
+                72.5 289
+                L79 289 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M79, 286 L87, 289 L79, 292 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M68.5, 110 L68.5 333.5 Q68.5 337.5
+                72.5 337.5
+                L79 337.5 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M79, 334.5 L87, 337.5 L79, 340.5 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M68.5, 110 L68.5 382 Q68.5 386
+                72.5 386
+                L79 386 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M79, 383 L87, 386 L79, 389 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M68.5, 110 L68.5 445.5 Q68.5 449.5
+                72.5 449.5
+                L79 449.5 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M79, 446.5 L87, 449.5 L79, 452.5 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M117, 479.5 L117 500.5 Q117 504.5
+                121 504.5
+                L129 504.5 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M129, 501.5 L137, 504.5 L129, 507.5 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M68.5, 110 L68.5 565.5 Q68.5 569.5
+                72.5 569.5
+                L79 569.5 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M79, 566.5 L87, 569.5 L79, 572.5 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M117, 599.5 L117 620.5 Q117 624.5
+                121 624.5
+                L129 624.5 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M129, 621.5 L137, 624.5 L129, 627.5 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M68.5, 110 L68.5 685.5 Q68.5 689.5
+                72.5 689.5
+                L79 689.5 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M79, 686.5 L87, 689.5 L79, 692.5 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M117, 719.5 L117 740.5 Q117 744.5
+                121 744.5
+                L129 744.5 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M129, 741.5 L137, 744.5 L129, 747.5 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M68.5, 110 L68.5 805.5 Q68.5 809.5
+                72.5 809.5
+                L79 809.5 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M79, 806.5 L87, 809.5 L79, 812.5 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M117, 839.5 L117 860.5 Q117 864.5
+                121 864.5
+                L129 864.5 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M129, 861.5 L137, 864.5 L129, 867.5 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M68.5, 110 L68.5 925.5 Q68.5 929.5
+                72.5 929.5
+                L79 929.5 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M79, 926.5 L87, 929.5 L79, 932.5 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M117, 959.5 L117 980.5 Q117 984.5
+                121 984.5
+                L129 984.5 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M129, 981.5 L137, 984.5 L129, 987.5 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M68.5, 110 L68.5 1045.5 Q68.5 1049.5
+                72.5 1049.5
+                L79 1049.5 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M79, 1046.5 L87, 1049.5 L79, 1052.5 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M117, 1079.5 L117 1100.5 Q117 1104.5
+                121 1104.5
+                L129 1104.5 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M129, 1101.5 L137, 1104.5 L129, 1107.5 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M68.5, 110 L68.5 1165.5 Q68.5 1169.5
+                72.5 1169.5
+                L79 1169.5 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M79, 1166.5 L87, 1169.5 L79, 1172.5 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M117, 1199.5 L117 1220.5 Q117 1224.5
+                121 1224.5
+                L129 1224.5 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M129, 1221.5 L137, 1224.5 L129, 1227.5 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M117, 1199.5 L117 1304 Q117 1308
+                121 1308
+                L129 1308 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M129, 1305 L137, 1308 L129, 1311 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M167, 1338 L167 1359 Q167 1363
+                171 1363
+                L179 1363 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M179, 1360 L187, 1363 L179, 1366 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M380.79999999999995, 1363 L430.2 1363  Q434.2 1363
+                434.2 1359
+                L434.2 1266 Q434.2 1258
+                430.2 1258
+                L175 1258  Q167 1258
+                167 1262
+                L167 1270"
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M164, 1270 L167, 1278 L170, 1270 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M117, 1199.5 L117 1407.5 Q117 1411.5
+                121 1411.5
+                L129 1411.5 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M129, 1408.5 L137, 1411.5 L129, 1414.5 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M68.5, 110 L68.5 1457.5 Q68.5 1461.5
+                72.5 1461.5
+                L79 1461.5 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M79, 1458.5 L87, 1461.5 L79, 1464.5 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M68.5, 110 L68.5 1506 Q68.5 1510
+                72.5 1510
+                L79 1510 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M79, 1507 L87, 1510 L79, 1513 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M68.5, 110 L68.5 1554.5 Q68.5 1558.5
+                72.5 1558.5
+                L79 1558.5 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M79, 1555.5 L87, 1558.5 L79, 1561.5 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M68.5, 110 L68.5 1603 Q68.5 1607
+                72.5 1607
+                L79 1607 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M79, 1604 L87, 1607 L79, 1610 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M68.5, 110 L68.5 1651.5 Q68.5 1655.5
+                72.5 1655.5
+                L79 1655.5 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M79, 1652.5 L87, 1655.5 L79, 1658.5 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M68.5, 110 L68.5 1700 Q68.5 1704
+                72.5 1704
+                L79 1704 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M79, 1701 L87, 1704 L79, 1707 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M68.5, 110 L68.5 1748.5 Q68.5 1752.5
+                72.5 1752.5
+                L79 1752.5 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M79, 1749.5 L87, 1752.5 L79, 1755.5 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M68.5, 110 L68.5 1797 Q68.5 1801
+                72.5 1801
+                L79 1801 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M79, 1798 L87, 1801 L79, 1804 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M68.5, 110 L68.5 1845.5 Q68.5 1849.5
+                72.5 1849.5
+                L79 1849.5 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M79, 1846.5 L87, 1849.5 L79, 1852.5 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M25, 40 L25 1909 Q25 1913
+                29 1913
+                L42 1913 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M42, 1910 L50, 1913 L42, 1916 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M68.5, 1928 L68.5 1957.5 Q68.5 1961.5
+                72.5 1961.5
+                L79 1961.5 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M79, 1958.5 L87, 1961.5 L79, 1964.5 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M68.5, 1928 L68.5 2021 Q68.5 2025
+                72.5 2025
+                L79 2025 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M79, 2022 L87, 2025 L79, 2028 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M117, 2055 L117 2076 Q117 2080
+                121 2080
+                L129 2080 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M129, 2077 L137, 2080 L129, 2083 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M117, 2055 L117 2124.5 Q117 2128.5
+                121 2128.5
+                L129 2128.5 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M129, 2125.5 L137, 2128.5 L129, 2131.5 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M68.5, 1928 L68.5 2174.5 Q68.5 2178.5
+                72.5 2178.5
+                L79 2178.5 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M79, 2175.5 L87, 2178.5 L79, 2181.5 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M68.5, 1928 L68.5 2223 Q68.5 2227
+                72.5 2227
+                L79 2227 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M79, 2224 L87, 2227 L79, 2230 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M68.5, 1928 L68.5 2271.5 Q68.5 2275.5
+                72.5 2275.5
+                L79 2275.5 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M79, 2272.5 L87, 2275.5 L79, 2278.5 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M68.5, 1928 L68.5 2320 Q68.5 2324
+                72.5 2324
+                L79 2324 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M79, 2321 L87, 2324 L79, 2327 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M68.5, 1928 L68.5 2368.5 Q68.5 2372.5
+                72.5 2372.5
+                L79 2372.5 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M79, 2369.5 L87, 2372.5 L79, 2375.5 Z" 
+        fill="#333" />
+            </g>
+            <g>
+               <path d="M68.5, 1928 L68.5 2417 Q68.5 2421
+                72.5 2421
+                L79 2421 "
+        style="fill:none; stroke:#444; stroke-width:1" />
+               <path d="M79, 2418 L87, 2421 L79, 2424 Z" 
+        fill="#333" />
+            </g>
+            </svg>
